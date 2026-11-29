@@ -1,0 +1,1906 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лахта &amp; Ярви — лоджи Rauni и Ukko на берегу Онежского озера</title>
+<meta name="description" content="Лахта & Ярви — лоджи Ukko и Rauni с панорамным остеклением на берегу Онежского озера. Камин, баня-бочка Фурако, рыбалка, закаты. Ялгуба, Карелия.">
+<link rel="icon" href="web/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="web/favicon_32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="web/favicon_192.png">
+<link rel="icon" type="image/svg+xml" href="web/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="web/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="web/fonts/inter-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="web/fonts/playfair-cyrillic.woff2" crossorigin>
+<link rel="stylesheet" href="web/fonts/fonts.css">
+<style>
+:root{
+  --bg:#0e1114;
+  --bg2:#13181c;
+  --bg3:#0a0c0e;
+  --line:rgba(255,255,255,.08);
+  --text:#e8e4da;
+  --muted:#9aa29e;
+  --amber:#d9a05b;
+  --amber2:#e8c07e;
+  --cedar:#8ba888;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(217,160,91,.3)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.container{max-width:1240px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--amber);font-weight:500}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--amber);opacity:.6}
+.eyebrow.center::after{content:"";width:34px;height:1px;background:var(--amber);opacity:.6}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12}
+.section{padding:110px 0}
+.section-title{font-size:clamp(30px,4.2vw,50px);margin:18px 0 22px}
+.section-sub{color:var(--muted);max-width:640px;font-size:16px}
+.accent{color:var(--amber)}
+.lead{margin-top:26px;font-size:17px;color:var(--muted);max-width:760px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:2px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;cursor:pointer;border:1px solid transparent;transition:all .3s ease;background:none;font-family:var(--sans)}
+.btn-solid{background:linear-gradient(150deg,#d43a2f,#a8231b);color:#fff;box-shadow:0 6px 22px rgba(200,45,35,.28)}
+.btn-solid:hover{background:linear-gradient(150deg,#e04a3e,#b52a20);transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:var(--text)}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+body.light{background:#f5f3ee}
+html.light-pending{background:#f5f3ee}
+html.light-pending body{--bg:#f5f3ee;--bg2:#fdfcf9;--bg3:#edeae2;--line:rgba(20,20,20,.14);--text:#191a1c;--muted:#61665f}
+/* ===== THEME TOGGLE + LIGHT THEME ===== */
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:none;color:var(--text);cursor:pointer;transition:all .3s;margin-right:10px}
+.theme-toggle:hover{border-color:#fff;color:#fff}
+.theme-toggle .ico-sun{display:none;width:19px;height:19px}
+.theme-toggle .ico-moon{width:19px;height:19px}
+body.light .theme-toggle{border-color:rgba(0,0,0,.25)}
+body.light .theme-toggle:hover{border-color:#000;color:#000}
+body.light .theme-toggle .ico-moon{display:none}
+body.light .theme-toggle .ico-sun{display:block}
+
+body.light{
+  --bg:#f5f3ee;--bg2:#fdfcf9;--bg3:#edeae2;--line:rgba(20,20,20,.14);
+  --text:#191a1c;--muted:#61665f;
+}
+body.light ::selection{background:rgba(200,40,30,.18)}
+body.light header.scrolled{background:rgba(245,243,238,.92);backdrop-filter:blur(14px)}
+body.light .btn-solid{box-shadow:0 6px 18px rgba(160,35,27,.25)}
+body.light .btn-line{border-color:#161616;color:#161616}
+body.light .btn-line:hover{background:rgba(0,0,0,.07)}
+body.light .btn-ghost{border-color:rgba(0,0,0,.35);color:var(--text)}
+body.light .btn-ghost:hover{border-color:#000;color:#000}
+body.light .fab-book{box-shadow:0 10px 26px rgba(160,35,27,.4),inset 0 1px 0 rgba(255,255,255,.25)}
+body.light .rc-wrap{background:linear-gradient(160deg,#ffffff,#f2efe8)}
+body.light .avail-box{background:rgba(0,0,0,.03)}
+body.light .avail-d{background:#ffffff;color:#17181a;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+body.light .avail-d.busy{background:rgba(0,0,0,.06);color:var(--muted)}
+body.light .trophy-grid figcaption{color:#fff}
+body.light .hero .veil{background:linear-gradient(180deg,rgba(240,238,230,0) 45%,rgba(240,238,230,.55) 88%,var(--bg))}
+body.light .hero-meta div span,body.light .hero-meta div b,body.light .hm-houses a{color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.55)}
+body.light .scroll-hint{color:var(--muted)}
+body.light .field input,body.light .field select,body.light .field textarea{background:#fff}
+/* ===== HEADER ===== */
+header{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 28px;transition:all .4s ease}
+header .inner{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:84px}
+header.scrolled{background:rgba(14,17,20,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:20px;letter-spacing:.06em}
+.logo svg{width:34px;height:34px}
+.logo b{font-weight:600}
+.logo small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+nav{display:flex;gap:34px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+nav a{color:var(--muted);transition:color .3s;position:relative}
+nav a:hover{color:var(--text)}
+nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--amber);transition:width .3s}
+nav a:hover::after{width:100%}
+.header-cta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:linear-gradient(150deg,#d43a2f,#a8231b);color:#fff;padding:11px 22px;transition:all .3s;border:0}
+.header-cta:hover{filter:brightness(1.12)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{width:24px;height:1.5px;background:var(--text);transition:all .3s}
+.burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.06);animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,14,.62) 0%,rgba(10,12,14,.34) 45%,var(--bg) 96%)}
+.hero-content{position:relative;z-index:2;padding:160px 0 90px;max-width:1240px;margin:0 auto;width:100%;text-shadow:0 2px 22px rgba(0,0,0,.55),0 1px 4px rgba(0,0,0,.4)}
+.hero h1{font-size:clamp(40px,7.2vw,92px);font-weight:500;margin:24px 0 20px;text-shadow:inherit}
+.hero h1 em{font-style:italic;color:var(--amber2)}
+.hero .tagline{font-size:clamp(15px,1.6vw,19px);color:#d8d4c9;max-width:600px}
+.hero-actions{display:flex;gap:16px;margin-top:40px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:40px;margin-top:64px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
+.hero-meta div span{display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:4px}
+.hero-meta div b{font-family:var(--serif);font-size:19px;font-weight:500}
+.scroll-hint{position:absolute;right:34px;bottom:90px;z-index:2;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.55);writing-mode:vertical-rl}
+.scroll-hint::after{content:"";display:block;width:1px;height:56px;background:linear-gradient(var(--amber),transparent);margin:12px auto 0}
+/* ===== PHILOSOPHY ===== */
+.philosophy{background:var(--bg2);position:relative;overflow:hidden}
+.philosophy .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
+.philosophy .text-col p{color:var(--muted);font-size:16.5px;margin-bottom:18px}
+.philosophy .dropcap::first-letter{font-family:var(--serif);font-size:58px;float:left;line-height:.9;padding:8px 12px 0 0;color:var(--amber)}
+.philosophy .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:44px;border:1px solid var(--line)}
+.philosophy .stat{background:var(--bg2);padding:26px 20px}
+.philosophy .stat b{font-family:var(--serif);font-size:30px;color:var(--amber2);display:block}
+.philosophy .stat span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+/* ===== HOUSES ===== */
+.house{position:relative}
+.house + .house{margin-top:120px}
+.soon-frame{position:relative;aspect-ratio:16/10;border:1px dashed rgba(217,160,91,.4);border-radius:24px;overflow:hidden;background:linear-gradient(165deg,#0b0e11,#10151a 55%,#141b20);display:flex;align-items:center;justify-content:center}
+.soon-frame svg{width:100%;height:100%;display:block}
+.soon-badge{position:absolute;top:16px;left:16px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(217,160,91,.12);border:1px solid rgba(217,160,91,.45);color:var(--amber);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.soon-badge i{width:7px;height:7px;border-radius:50%;background:var(--amber);animation:soonPulse 1.8s infinite}
+@keyframes soonPulse{0%{box-shadow:0 0 0 0 rgba(217,160,91,.45)}70%{box-shadow:0 0 0 9px rgba(217,160,91,0)}100%{box-shadow:0 0 0 0 rgba(217,160,91,0)}}
+.soon-tag{position:absolute;right:16px;bottom:14px;font-family:var(--serif);font-style:italic;color:rgba(217,160,91,.6);font-size:14px}
+.socials .socials-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:900px;margin:48px auto 0}
+.socials .socials-grid .soc-card:last-child:nth-child(odd){grid-column:1 / -1}
+/* бейдж вместимости в карточке дома */
+.house-cap{display:inline-flex;align-items:center;gap:9px;margin:16px 0 4px;padding:9px 16px;border-radius:999px;border:1px solid rgba(217,160,91,.45);background:rgba(217,160,91,.08);color:#e6c887;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.house-cap svg{width:17px;height:17px;flex:none}
+.house-cap b{font-family:var(--serif);font-size:17px;letter-spacing:.02em;color:#f2d9a0}
+/* кликабельные дома в hero-meta */
+.hm-houses a{color:#e6c887;text-decoration:none;border-bottom:1px dashed rgba(230,200,135,.5);transition:color .25s,border-color .25s}
+.hm-houses a:hover{color:#f2d9a0;border-bottom-color:#f2d9a0}
+/* подсветка карточки при переходе по имени */
+@keyframes houseGlow{0%{box-shadow:0 0 0 2px rgba(217,160,91,0)}30%{box-shadow:0 0 0 2px rgba(217,160,91,.75)}100%{box-shadow:0 0 0 2px rgba(217,160,91,0)}}
+.house.flash>.container .house-block{animation:houseGlow 2.4s ease;border-radius:24px}
+.soc-card{display:flex;align-items:center;gap:18px;padding:24px 26px;background:linear-gradient(160deg,#12161a,#0d1013);border:1px solid rgba(255,255,255,.09);border-radius:18px;text-decoration:none;transition:border-color .3s,transform .3s;min-width:0}
+.soc-card:hover{border-color:rgba(217,160,91,.55);transform:translateY(-3px)}
+.soc-ico{flex:0 0 50px;width:50px;height:50px;border:1px solid rgba(217,160,91,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--amber)}
+.soc-ico svg{width:24px;height:24px}
+.soc-txt{display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
+.soc-name{font-family:var(--serif);font-size:19px;color:#e8e4da}
+.soc-desc{font-size:12.5px;color:#9aa29e;line-height:1.5}
+.soc-go{margin-left:auto;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);white-space:nowrap}
+@media(max-width:860px){.socials .socials-grid{grid-template-columns:1fr}}
+@media(max-width:480px){
+  .soc-card{flex-wrap:wrap;gap:14px;padding:18px 18px}
+  .soc-ico{flex:0 0 44px;width:44px;height:44px}
+  .soc-ico svg{width:20px;height:20px}
+  .soc-name{font-size:17px}
+  .soc-desc{font-size:12px}
+  .soc-go{margin-left:64px}
+}
+.video-more{text-align:center;margin-top:16px;font-size:13px;color:#9aa29e}
+.video-more a{color:var(--amber);text-decoration:none;border-bottom:1px solid rgba(217,160,91,.4);padding-bottom:1px}
+.house-num{font-family:var(--serif);font-style:italic;font-size:110px;color:rgba(217,160,91,.12);position:absolute;top:-46px;z-index:0;user-select:none}
+.house-block{display:grid;grid-template-columns:1.15fr .85fr;gap:0;position:relative;z-index:1}
+.house-block.rev{grid-template-columns:.85fr 1.15fr}
+.house-media{position:relative;overflow:hidden}
+.house-media .main-img{width:100%;height:100%;min-height:520px;object-fit:cover;transition:transform 8s ease}
+.house-block:hover .main-img{transform:scale(1.05)}
+.house-thumbs{position:static;display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:4px;scrollbar-width:none}
+.house-thumbs::-webkit-scrollbar{display:none}
+.house-thumbs button{width:92px;height:64px;flex:0 0 auto;border:2px solid rgba(255,255,255,.18);background:rgba(10,12,14,.6);cursor:pointer;padding:0;overflow:hidden;transition:all .3s;border-radius:10px}
+.house-thumbs button img{width:100%;height:100%;object-fit:cover}
+.house-thumbs button.active{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber)}
+.house-thumbs button:hover{border-color:var(--amber2)}
+.gal-frame{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:24px;background:#0a0c0e}
+.gal-frame .main-img{width:100%;height:100%;min-height:0;object-fit:cover;display:block;transition:opacity .25s}
+.gal-prev,.gal-next{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(10,12,14,.55);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:22px;cursor:pointer;z-index:5;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);transition:background .2s;line-height:1;padding-bottom:3px}
+.gal-prev:hover,.gal-next:hover{background:rgba(10,12,14,.8);border-color:var(--amber)}
+.gal-prev{left:14px}.gal-next{right:14px}
+.gal-count{position:absolute;right:14px;top:12px;background:rgba(10,12,14,.65);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;z-index:5;backdrop-filter:blur(4px)}
+.house-info{background:var(--bg2);padding:56px 54px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.house-block.rev .house-info{background:var(--bg)}
+.house-info h3{font-size:clamp(34px,4vw,52px);margin:14px 0 8px}
+.house-info .sub{font-family:var(--serif);font-style:italic;color:var(--amber);font-size:17px}
+.house-desc{color:var(--muted);font-size:15.5px;margin-top:22px}
+.house-feats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 26px;margin-top:28px;border-top:1px solid var(--line);padding-top:26px}
+.house-feats li{list-style:none;font-size:13.5px;color:#c9c5ba;display:flex;gap:10px;align-items:flex-start}
+.house-feats svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--amber)}
+.house-spec{display:flex;gap:34px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.house-spec div span{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.house-spec div b{font-family:var(--serif);font-size:22px;font-weight:500;color:var(--text)}
+.house-spec div b small{font-size:13px;color:var(--muted);font-family:var(--sans);font-weight:300}
+.house-actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+/* ===== TOUR ===== */
+.tour{background:var(--bg3);position:relative;overflow:hidden}
+.tour .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.video-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:860px){.video-grid{grid-template-columns:1fr}}
+.tour-stage{position:relative;aspect-ratio:16/9;border:1px solid var(--line);overflow:hidden;cursor:grab;background:linear-gradient(160deg,#0c0f12,#11161a)}
+.tour-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease,transform .8s ease}
+.tour-stage.dragging{cursor:grabbing}
+.tour-stage .grab-hint{position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:5;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.7);background:rgba(10,12,14,.55);padding:8px 16px;backdrop-filter:blur(6px);pointer-events:none}
+.tour-stage .prev,.tour-stage .next{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(10,12,14,.55);color:#fff;font-size:16px;cursor:pointer;backdrop-filter:blur(6px);transition:all .3s;display:flex;align-items:center;justify-content:center}
+.tour-stage .prev{left:14px}.tour-stage .next{right:14px}
+.tour-stage .prev:hover,.tour-stage .next:hover{border-color:var(--amber);color:var(--amber)}
+.tour-stage .dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:6}
+.tour-stage .dots button{width:26px;height:3px;border:none;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s;padding:0}
+.tour-stage .dots button.active{background:var(--amber)}
+.tour-switch{display:flex;gap:0;margin-bottom:30px;border:1px solid var(--line);width:fit-content}
+.tour-switch button{padding:13px 28px;background:none;border:none;color:var(--muted);font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:all .3s}
+.tour-switch button.active{background:rgba(217,160,91,.14);color:var(--amber2)}
+.tour-caption{position:absolute;bottom:14px;left:16px;z-index:6;font-family:var(--serif);font-style:italic;font-size:14px;color:#e8e4da;background:rgba(10,12,14,.55);padding:6px 14px;backdrop-filter:blur(6px)}
+/* ===== NATURE / SERVICES ===== */
+.nature{background:var(--bg2)}
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:60px}
+.serv{background:var(--bg2);padding:40px 34px;transition:background .3s}
+.serv:hover{background:var(--bg)}
+.serv svg{width:30px;height:30px;color:var(--amber);margin-bottom:18px}
+.serv h4{font-family:var(--serif);font-size:20px;font-weight:500;margin-bottom:10px}
+.serv p{color:var(--muted);font-size:14px}
+/* ===== GALLERY ===== */
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:60px}
+.gallery-grid figure{position:relative;overflow:hidden;cursor:pointer;aspect-ratio:4/3}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.gallery-grid figure:hover img{transform:scale(1.07)}
+.gallery-grid figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(8,10,12,.85));font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#d8d4c9;opacity:0;transition:opacity .4s}
+.gallery-grid figure:hover figcaption{opacity:1}
+/* ===== LOCATION ===== */
+.location{background:var(--bg)}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:stretch;margin-top:50px}
+.loc-map{position:relative;min-height:420px;border:1px solid var(--line)}
+.loc-map iframe{position:absolute;inset:0;width:100%;height:100%;filter:grayscale(1) invert(.9) contrast(.9);border:none}
+.loc-card{background:var(--bg2);padding:46px 44px;border-left:1px solid var(--amber)}
+.loc-card ul{list-style:none;margin-top:26px}
+.loc-card li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;color:#c9c5ba}
+.loc-card li:last-child{border-bottom:none}
+.loc-card svg{width:20px;height:20px;flex:none;color:var(--amber);margin-top:2px}
+.loc-card .btn{margin-top:30px}
+/* ===== BOOKING ===== */
+.booking{background:var(--bg3)}
+.form-card{max-width:760px;margin:56px auto 0;background:var(--bg2);border:1px solid var(--line);padding:52px 54px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.field{margin-bottom:22px}
+.field label{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:14px 16px;font-family:var(--sans);font-size:15px;font-weight:300;border-radius:2px;transition:border .3s;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239aa29e' fill='none' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--amber)}
+.field input.date::-webkit-calendar-picker-indicator{filter:invert(.7)}
+.form-note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:18px}
+/* ===== FOOTER ===== */
+footer{border-top:1px solid var(--line);padding:60px 0 34px;background:var(--bg2)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px;margin-bottom:50px}
+.foot-grid h5{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--amber);margin-bottom:18px;font-weight:500}
+.foot-grid p{color:var(--muted);font-size:14px;max-width:340px}
+.foot-grid a{color:var(--muted);display:block;margin-bottom:10px;font-size:14px;transition:color .3s}
+.foot-grid a:hover{color:var(--amber2)}
+.foot-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+/* ===== REVIEWS ===== */
+.reviews{background:var(--bg2)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.rev-card{background:var(--bg);border:1px solid var(--line);padding:34px 30px;display:flex;flex-direction:column}
+.rev-stars{display:flex;gap:4px;margin-bottom:16px;color:var(--amber)}
+.rev-stars svg{width:14px;height:14px}
+.rev-text{font-size:14.5px;color:#c9c5ba;line-height:1.7;flex:1}
+.rev-who{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.rev-who b{font-family:var(--serif);font-size:16px;font-weight:500}
+.rev-who span{font-size:12px;color:var(--muted)}
+.superhost{display:inline-flex;align-items:center;gap:8px;margin-top:26px;padding:10px 18px;border:1px solid rgba(217,160,91,.4);background:rgba(217,160,91,.08);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber2)}
+.superhost svg{width:16px;height:16px}
+/* ===== EXTRAS (доп. услуги с ценами) ===== */
+.extras{background:var(--bg3)}
+.extra-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:52px}
+.extra{background:var(--bg3);padding:32px 30px;display:flex;justify-content:space-between;align-items:center;gap:16px;min-width:0}
+.extra .name{font-family:var(--serif);font-size:18px;font-weight:500;overflow-wrap:anywhere}
+.extra .price{font-size:13px;color:var(--amber2);letter-spacing:.06em;white-space:nowrap}
+@media(max-width:380px){
+  .extra{flex-direction:column;align-items:flex-start;gap:8px;padding:24px 22px}
+}
+.extra-note{font-size:13px;color:var(--muted);margin-top:18px;text-align:center}
+/* ===== TROPHY ===== */
+.trophy{background:var(--bg3)}
+.trophy-sub{text-align:center;color:var(--muted);max-width:620px;margin:14px auto 0;font-size:15px}
+.trophy-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.trophy-grid figure{position:relative;margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:#000}
+.trophy-grid figure.tr-big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.trophy-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;filter:saturate(.92)}
+.trophy-grid figure:hover img{transform:scale(1.05);filter:saturate(1)}
+.trophy-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;font-size:12px;color:#e8e4da;background:linear-gradient(180deg,transparent,rgba(10,10,10,.85));opacity:0;transition:opacity .35s}
+.trophy-grid figure:hover figcaption{opacity:1}
+.trophy-cta{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:40px;flex-wrap:wrap}
+.trophy-hint{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.trophy-grid{grid-template-columns:repeat(2,1fr)}.trophy-grid figure.tr-big{grid-column:span 2;aspect-ratio:16/10}}
+@media(max-width:520px){.trophy-grid{gap:10px}}
+
+/* ===== MOBILE TEXT FIXES ===== */
+@media(max-width:640px){
+  h1,h2,h3,h4,.section-title,.house-info h3{overflow-wrap:break-word;word-break:normal;hyphens:none;line-height:1.22}
+  .section-title{font-size:clamp(24px,7vw,34px)}
+  p,li,.extra-note,.form-note,.rc-sub,.trophy-sub,.avail-soon,.k-desc{overflow-wrap:anywhere;line-height:1.6}
+  .soc-txt,.soc-desc{overflow-wrap:anywhere;min-width:0}
+  .soc-name{white-space:nowrap}
+  .soc-card{align-items:flex-start}
+  .soc-body b{display:block;margin-bottom:4px}
+  .hero-meta div b{font-size:15px;line-height:1.35}
+  .house-spec div b{font-size:15px}
+  .house-cap span{white-space:normal;line-height:1.35}
+  .trophy-hint{text-align:center}
+  .soc-card small{line-height:1.4}
+}
+/* ===== SIGHTS (достопримечательности) ===== */
+.sights{background:var(--bg2);position:relative;overflow:hidden}
+.sights .slider{display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center;margin-top:64px}
+.sights-media{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:#0a0c0e}
+.sights-media img{width:100%;height:100%;object-fit:cover;transition:opacity .45s ease,transform 6s ease}
+.sights-media:hover img{transform:scale(1.03)}
+.sights-media .s-count{position:absolute;right:14px;top:12px;background:rgba(10,12,14,.65);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;z-index:5;backdrop-filter:blur(4px);letter-spacing:.1em}
+.sights-nav{display:flex;align-items:center;gap:16px;margin-top:22px}
+.sights-nav .arr{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(10,12,14,.55);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;flex:none}
+.sights-nav .arr:hover{border-color:var(--amber);color:var(--amber);background:rgba(217,160,91,.08)}
+.sights-dots{display:flex;gap:8px;flex:1}
+.sights-dots button{width:26px;height:3px;border:none;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s;padding:0}
+.sights-dots button.active{background:var(--amber)}
+.sights-info{position:relative}
+.sights-info .s-num{font-family:var(--serif);font-style:italic;font-size:64px;color:rgba(217,160,91,.16);line-height:1;user-select:none}
+.sights-info h3{font-size:clamp(26px,3vw,38px);margin:10px 0 8px}
+.sights-info .s-sub{font-family:var(--serif);font-style:italic;color:var(--amber);font-size:16.5px}
+.sights-info .s-desc{color:var(--muted);font-size:15.5px;margin-top:18px}
+.sights-info .s-dist{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding:10px 16px;border:1px solid var(--line);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber2);background:rgba(217,160,91,.06)}
+.sights-info .s-dist svg{flex:none}
+.fade-in{animation:sightsFade .55s ease}
+@keyframes sightsFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+/* ===== AURORA (северное сияние) ===== */
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.aurora i{position:absolute;border-radius:50%;filter:blur(64px);mix-blend-mode:screen;will-change:transform}
+.aurora i:nth-child(1){width:46vw;height:24vh;left:-8vw;top:12vh;background:radial-gradient(ellipse at center,rgba(74,222,128,.5),transparent 65%);animation:aur1 17s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:40vw;height:22vh;right:-7vw;top:26vh;background:radial-gradient(ellipse at center,rgba(217,160,91,.34),transparent 65%);animation:aur2 21s ease-in-out infinite alternate}
+.aurora i:nth-child(3){width:32vw;height:17vh;left:22vw;top:4vh;background:radial-gradient(ellipse at center,rgba(110,231,183,.44),transparent 65%);animation:aur3 25s ease-in-out infinite alternate}
+@keyframes aur1{from{transform:translateX(-4vw) scaleY(.9)}to{transform:translateX(7vw) scaleY(1.18)}}
+@keyframes aur2{from{transform:translateX(4vw) scale(1)}to{transform:translateX(-8vw) scaleY(1.22)}}
+@keyframes aur3{from{transform:translateX(0) scaleY(1)}to{transform:translateX(-4vw) scaleY(1.3) translateY(2vh)}}
+@media (prefers-reduced-motion:reduce){.aurora i{animation:none}}
+/* ===== PINES (сосны, параллакс) ===== */
+.pines{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:2;pointer-events:none;background-repeat:repeat-x;background-size:340px 150px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 150'%3E%3Cg fill='%230b0e12'%3E%3Cpath d='M40 150V96L22 96L52 52L82 96L64 96V150Z'/%3E%3Cpath d='M150 150V104L136 104L158 70L180 104L166 104V150Z'/%3E%3Cpath d='M252 150V90L232 90L264 42L296 90L276 90V150Z'/%3E%3C/g%3E%3C/svg%3E")}
+.pines.back{height:96px;background-size:280px 96px;opacity:.55;z-index:1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 96'%3E%3Cg fill='%2313181c'%3E%3Cpath d='M30 96V62L17 62L38 30L59 62L46 62V96Z'/%3E%3Cpath d='M120 96V66L110 66L128 40L146 66L136 66V96Z'/%3E%3Cpath d='M205 96V56L190 56L216 22L242 56L227 56V96Z'/%3E%3C/g%3E%3C/svg%3E")}
+/* ===== ORNAMENT (карельский узор — вышивка красной нитью, перекрашена в золото) ===== */
+.ornament{height:34px;opacity:.9;margin:6px 0;background-repeat:repeat-x;background-size:auto 100%;background-position:center;background-image:url("web/ornament_red.png")}
+/* живая занятость */
+.avail-box{margin:22px 0 6px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02)}
+.avail-head{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#d8b878;margin-bottom:12px}
+.avail-live{color:var(--muted);letter-spacing:.04em;text-transform:none;font-size:11px}
+.avail-soon{color:var(--muted);font-size:13px;line-height:1.5}
+.avail-months{display:flex;gap:26px;flex-wrap:wrap}
+.avail-m{min-width:210px}
+.avail-m b{display:block;font-family:var(--serif);font-weight:500;font-size:15px;margin-bottom:8px;text-transform:capitalize}
+.avail-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;font-size:10.5px}
+.avail-grid .wd{color:var(--muted);text-align:center;padding:2px 0;opacity:.7}
+.avail-d{position:relative;text-align:center;padding:4px 0;border-radius:6px;background:#ffffff;color:#17181a;font-weight:600;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.avail-d.busy{background:rgba(255,255,255,.05);color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(216,184,120,.55)}
+.avail-past{visibility:hidden}
+.avail-leg{display:flex;gap:18px;margin-top:12px;font-size:11px;color:var(--muted)}
+.avail-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.avail-leg .free{background:rgba(255,255,255,.6)}
+.avail-leg .busy-l{background:rgba(255,255,255,.12)}
+
+    /* Override homereserve widget green dates -> white */
+    #hr-widget .hr-calendar-day-available,
+    #hr-widget .hr-calendar__day--available,
+    #hr-widget td.hr-calendar-day-available,
+    .hr-calendar-day-available,
+    .hr-calendar__day--available,
+    #hr-widget td.available,
+    #hr-widget .day-available { 
+      background: #ffffff !important; 
+      color: #17181a !important; 
+    }
+    #hr-widget .hr-calendar-day-available:hover,
+    #hr-widget .hr-calendar__day--available:hover { 
+      background: rgba(255,255,255,.8) !important; 
+    }
+@media(max-width:640px){.avail-box{padding:14px}.avail-months{gap:16px}}
+/* виджет RealtyCalendar */
+.rc-wrap{margin:0 0 54px;padding:36px 30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(160deg,#12161a,#0d1013)}
+.rc-title{font-family:var(--serif);font-size:26px;font-weight:500;margin-bottom:10px}
+.rc-sub{color:var(--muted);font-size:14px;max-width:640px;margin-bottom:22px}
+@media(max-width:640px){.rc-wrap{padding:22px 16px}.rc-title{font-size:21px}}
+/* белая лента под орнаментом (клиент: «белый фон в некоторых местах где орнамент») */
+.ornament.on-white{background-color:#f7f5ef;border-top:1px solid #e8e2d4;border-bottom:1px solid #e8e2d4;opacity:1}
+/* ===== Плавающие круглые кнопки: Забронировать + Яндекс Карты ===== */
+.fab{position:fixed;right:18px;bottom:18px;z-index:900;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.fab-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.fab-book{background:linear-gradient(150deg,#e04438,#a8231b);color:#fff;box-shadow:0 10px 28px rgba(190,45,35,.42),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .25s,box-shadow .25s}
+.fab-book:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 34px rgba(255,255,255,.28),ins}
+.fab-tg{background:linear-gradient(150deg,#37aee2,#1e87c7);color:#fff;box-shadow:0 10px 28px rgba(40,140,200,.38),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .25s,box-shadow .25s}
+.fab-tg:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 34px rgba(40,140,200,.5)}
+.fab-tg svg{width:30px;height:30px}
+.fab-wa{background:linear-gradient(150deg,#2bbf62,#128c7e);color:#fff;box-shadow:0 10px 28px rgba(32,180,100,.38),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .25s,box-shadow .25s}
+.fab-wa:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 34px rgba(32,180,100,.5)}
+.fab-wa svg{width:30px;height:30px}
+.fab-map{background:#161b20;border:1px solid rgba(255,255,255,.16);color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.45);transition:transform .25s,border-color .25s}
+.fab-map:hover{transform:translateY(-3px);border-color:rgba(226,35,26,.65)}
+.fab-btn svg{width:26px;height:26px}
+.fab-label{margin-top:3px;font-size:7.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1.15;text-align:center;max-width:58px}
+@media(max-width:640px){
+  .fab{right:12px;bottom:12px;gap:10px}
+  .fab-btn{width:56px;height:56px}
+  .fab-btn svg{width:23px;height:23px}
+  .fab-label{font-size:6.5px;max-width:52px}
+}
+/* ===== KARELIA MAP ===== */
+.k-map{position:relative;margin-top:70px;border:1px solid var(--line);background:linear-gradient(180deg,var(--bg3),var(--bg2));padding:34px 40px 30px}
+.k-map .k-title{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--amber);margin-bottom:22px}
+.k-map .k-title::before{content:"";width:30px;height:1px;background:var(--amber);opacity:.6}
+.k-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.k-canvas svg{width:100%;height:auto;display:block}
+.k-shape{fill:none;stroke:rgba(232,228,218,.5);stroke-width:1.2;stroke-linejoin:round}
+.k-lake{fill:rgba(74,120,150,.14);stroke:rgba(140,190,220,.35);stroke-width:1}
+.k-dot{fill:var(--amber);transition:fill .25s,transform .25s}
+.k-pulse{fill:none;stroke:var(--amber);stroke-width:1}
+.k-label{fill:#9aa29e;font-size:9px;font-family:'Inter',sans-serif;letter-spacing:.08em}
+.k-label.hl{fill:var(--amber2);font-weight:600;letter-spacing:.12em}
+.k-home{fill:var(--amber2);stroke:none;transition:fill .25s,transform .25s}
+.k-marker{cursor:pointer;outline:none}
+.k-marker .k-dot,.k-marker .k-home{transform-box:fill-box;transform-origin:center}
+.k-marker:hover .k-dot{fill:var(--amber2);transform:scale(1.6)}
+.k-marker:hover .k-home{fill:#fff;transform:scale(1.5)}
+.k-marker:focus-visible .k-dot,.k-marker:focus-visible .k-home{stroke:var(--amber2);stroke-width:1.6;stroke-dasharray:none}
+.k-marker.active .k-dot{fill:var(--amber2);transform:scale(1.5)}
+.k-marker.active .k-home{fill:#fff;transform:scale(1.4)}
+.k-marker.active .k-pulse{stroke:var(--amber2)}
+.k-detail{min-width:0}
+.k-detail img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;border:1px solid var(--line);transition:opacity .4s ease;background:#0a0c0e;display:block}
+.k-info{padding:18px 4px 0}
+.k-name{font-family:var(--serif);font-size:22px;font-weight:500;line-height:1.2}
+.k-desc{color:var(--muted);font-size:14.5px;margin-top:8px}
+.k-dist{display:inline-flex;margin-top:14px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber2);border:1px solid var(--line);padding:7px 13px;background:rgba(217,160,91,.06)}
+.k-hint{font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:.04em}
+.k-hint b{color:var(--amber2);font-weight:500}
+.k-pulse-anim{transform-origin:center;transform-box:fill-box;animation:kPulse 2.4s ease-out infinite}
+@keyframes kPulse{0%{transform:scale(.4);opacity:.9}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
+.k-marker.active .k-pulse-anim{animation:none;opacity:.6}
+/* ===== STAMP (Сделано в Карелии) ===== */
+.stamp{width:104px;height:104px;flex:none;margin-top:30px;opacity:.9}
+.stamp svg{width:100%;height:100%}
+.stamp .st-t{fill:none;stroke:var(--amber);stroke-width:1}
+.stamp .st-path{fill:none;stroke:var(--amber);stroke-width:1.2;stroke-dasharray:3 2.4;opacity:.85}
+.stamp text{font-family:'Inter',sans-serif;font-size:8.6px;letter-spacing:.22em;fill:var(--amber2)}
+.stamp .st-mark{fill:none;stroke:var(--amber);stroke-width:1.1}
+/* ===== EXTRAS icons ===== */
+.extra svg{width:26px;height:26px;color:var(--amber);margin-bottom:12px}
+/* ===== ACTIVE (активный отдых) ===== */
+.act-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:60px}
+.act-card{background:var(--bg2);display:flex;flex-direction:column}
+.act-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform 5s ease}
+.act-card:hover img{transform:scale(1.04)}
+.act-media{overflow:hidden}
+.act-body{padding:30px 30px 34px;display:flex;flex-direction:column;flex:1}
+.act-body h4{font-family:var(--serif);font-size:21px;font-weight:500;margin-bottom:10px}
+.act-body p{color:var(--muted);font-size:14px;margin-bottom:18px;flex:1}
+.act-price{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2);border-top:1px solid var(--line);padding-top:14px}
+.act-price small{display:block;color:var(--muted);letter-spacing:.04em;text-transform:none;font-size:12.5px;margin-top:4px}
+@media(max-width:1024px){.act-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.act-grid{grid-template-columns:1fr}.act-body{padding:24px 22px 26px}}
+/* ===== LIGHTBOX ===== */
+.lightbox{position:fixed;inset:0;z-index:300;background:rgba(8,10,12,.96);display:none;align-items:center;justify-content:center;padding:40px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:86vh;object-fit:contain}
+.lightbox .close{position:absolute;top:24px;right:30px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s}
+.lightbox .close:hover{border-color:var(--amber);color:var(--amber)}
+/* ===== TOAST ===== */
+.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(80px);z-index:400;background:var(--bg2);border:1px solid var(--amber);color:var(--text);padding:16px 28px;font-size:14px;transition:transform .5s ease;max-width:90vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.toast.err{border-color:#c96a5b}
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  nav{display:none}
+  .burger{display:flex}
+  .house-block,.house-block.rev{grid-template-columns:1fr}
+  .house-media .main-img{min-height:380px}
+  .house-info{padding:40px 32px}
+  .philosophy .grid{grid-template-columns:1fr;gap:40px}
+  .tour .wrap{grid-template-columns:1fr;gap:44px}
+  .serv-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .extra-grid{grid-template-columns:1fr 1fr}
+  .loc-grid{grid-template-columns:1fr}
+  .form-card{padding:36px 28px}
+  .sights .slider{grid-template-columns:1fr;gap:44px}
+  .k-grid{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:640px){
+  .container{padding:0 20px}
+  .section{padding:70px 0}
+  .serv-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .extra-grid{grid-template-columns:1fr}
+  .extra{padding:24px 22px}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid figure{aspect-ratio:4/5}
+  .form-row{grid-template-columns:1fr}
+  .hero-meta{gap:18px;margin-top:44px}
+  .hero-meta div b{font-size:16px}
+  .hero h1{font-size:clamp(34px,10.5vw,46px)}
+  .hero .tagline{font-size:14.5px}
+  .hero-content{padding:120px 0 60px}
+  .house-num{display:none}
+  .house-block{margin-top:8px}
+  .house-media .main-img{min-height:260px}
+  .house-thumbs{left:10px;bottom:10px;gap:6px}
+  .house-thumbs button{width:46px;height:36px}
+  .house-info{padding:30px 24px}
+  .house-feats{grid-template-columns:1fr;gap:8px 0}
+  .house-spec{flex-wrap:wrap;gap:16px}
+  .house-spec div b{font-size:19px}
+  .house-actions .btn{flex:1;justify-content:center;padding:14px 14px;font-size:12px}
+  .eyebrow{font-size:10px}
+  .section-title{margin:14px 0 16px}
+  .lead{margin-top:18px;font-size:15px}
+  .philosophy .stats{margin-top:30px}
+  .philosophy .stat{padding:20px 10px}
+  .philosophy .stat b{font-size:24px}
+  .tour .wrap{gap:34px}
+  .tour-switch{width:100%}
+  .tour-switch button{flex:1;padding:12px 6px;font-size:11px;text-align:center}
+  .tour-stage{aspect-ratio:4/3;min-height:230px}
+  .tour-stage .prev,.tour-stage .next{width:36px;height:36px;font-size:14px}
+  .tour-stage .dots button{width:18px}
+  .grab-hint{font-size:9px;padding:6px 12px;white-space:nowrap}
+  .loc-map{min-height:300px}
+  .loc-card{padding:30px 24px}
+    .loc-card h3{font-size:24px}
+    .form-card{padding:26px 20px}
+    .foot-grid{grid-template-columns:1fr;gap:34px;margin-bottom:34px}
+  .superhost{font-size:10.5px;padding:9px 12px}
+  .lightbox{padding:14px}
+  .lightbox img{max-width:96vw;max-height:82vh}
+  .scroll-hint{display:none}
+  .header-cta{display:none}
+  header .inner{height:72px}
+  header{padding:0 16px}
+  .header-cta{display:none}
+  .sights .slider{margin-top:44px;gap:36px}
+  .sights-info .s-num{font-size:46px}
+  .sights-nav{gap:12px}
+  .sights-nav .arr{width:40px;height:40px}
+  .sights-dots button{width:20px}
+}
+@media(max-width:380px){
+  .container{padding:0 16px}
+  .hero-meta{flex-direction:column;gap:12px}
+  .hero-actions .btn{width:100%}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .rev-card{padding:26px 22px}
+  .tour-stage{min-height:200px}
+  .philosophy .stats{grid-template-columns:1fr}
+  footer{padding:44px 0 28px}
+}
+</style>
+<script>(function(){try{var t=localStorage.getItem('karelia-theme');if(t==='light')document.documentElement.classList.add('light-pending');}catch(e){}})();</script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <div class="inner">
+    <a class="logo" href="#top">
+          <img src="web/logo_128.png" loading="lazy" alt="Лахта & Ярви" style="width:44px;height:44px;object-fit:contain;border-radius:10px">
+          <span>Лахта&nbsp;&amp;&nbsp;Ярви<small>Аренда домов в Карелии · Лахта · Ярви · Рауни · Укко</small></span>
+          </a>
+          <nav id="nav">
+      <a href="#houses">Дома</a>
+      <a href="#tour">3D-тур</a>
+    <a href="#video">Видео</a>
+      <a href="#nature">Окружение</a>
+      <a href="#sights">Что посмотреть</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#extras">Развлечения</a>
+      <a href="#booking">Бронирование</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему"><svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 13A8 8 0 1 1 11 4a6.5 6.5 0 0 0 9 9z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <a class="header-cta" href="#booking">Забронировать</a>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="bg" style="background-image:url('web/ukko_24.jpg')"></div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="veil"></div>
+  <div class="pines back" aria-hidden="true"></div>
+  <div class="pines" aria-hidden="true"></div>
+  <div class="hero-content container">
+      <img src="web/logo_192.png" loading="lazy" alt="Лахта & Ярви — логотип" style="width:110px;height:110px;object-fit:contain;margin-bottom:20px;filter:drop-shadow(0 6px 24px rgba(0,0,0,.5))">
+      <span class="eyebrow">Лахта &amp; Ярви · Республика Карелия</span>
+    <h1><span id="heroT1">Сказка на берегу</span><br><em id="heroT2">Онежского озера</em></h1>
+    <p class="tagline" id="heroTag">Карельские лоджи Ukko и Rauni с панорамным остеклением и настоящий сруб из сосны на первой береговой линии. Камин, баня-бочка Фурако, свой пляж, тишина и закаты над Онежским озером. Бронь целиком: только вы, семья и природа.</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="#houses">Смотреть дома</a>
+      <a class="btn btn-ghost" href="#tour">Панорамный 3D-тур</a>
+    </div>
+    <div class="hero-meta">
+      <div><span>Онежское озеро</span><b>Второе по величине в Европе</b></div>
+      <div class="hm-houses"><span>Три отдельных дома, каждый со своим участком</span><b><a href="#houses" data-jump="lahata">Лахта</a> · <a href="#houses" data-jump="rauni">Rauni</a> · <a href="#houses" data-jump="ukko">Ukko</a></b></div>
+      <div><span>Бронь целиком</span><b>Только ваша компания</b></div>
+    </div>
+  </div>
+  <div class="scroll-hint">Листайте вниз</div>
+</section>
+
+<div class="ornament on-white" aria-hidden="true"></div>
+
+<!-- ===== PHILOSOPHY ===== -->
+<section class="philosophy section" id="philosophy">
+  <div class="container">
+    <div class="grid">
+      <div class="text-col">
+        <span class="eyebrow">Наша философия</span>
+        <h2 class="section-title">Место силы<br>для лучшего отдыха</h2>
+        <p class="dropcap">Лоджи уютно расположились вдали от шума городов — на берегу залива Ялгуба Онежского озера, второго по величине пресноводного водоёма в Европе. Эти места буквально питают энергией: пение птиц на открытой веранде, азартная рыбалка, прогулки по девственному лесу и уютный вечер у камина.</p>
+        <p>Лоджи возведены на берегу ручья, который впадает в Онежское озеро, а карельский сруб стоит на первой береговой линии с собственным пляжем — этот уголок остался максимально нетронутым. Здесь воплощается ваш сценарий сказочного отдыха посреди первозданной природы Карелии.</p>
+        <div class="stats">
+          <div class="stat"><b>4</b><span>дома на берегу</span></div>
+          <div class="stat"><b>230 м²</b><span>общая площадь</span></div>
+          <div class="stat"><b>20</b><span>гостей максимум</span></div>
+        </div>
+      </div>
+      <div class="media-col">
+        <div class="loc-map" style="min-height:560px">
+          <img loading="lazy" src="web/rauni_02.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" alt="Лодж Rauni вечером">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOUSES ===== -->
+<section class="section" id="houses">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Дома</span>
+    <h2 class="section-title section-title" style="text-align:center">Три отдельных дома, каждый со&nbsp;своим участком,<br>на берегу Онежского озера</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Лоджи Ukko и Rauni носят имена карельских богов, Лахта — настоящий карельский сруб. Выбирайте под свою компанию: для двоих, семьи или большой компании друзей.</p>
+  </div>
+
+  <!-- LAHTA -->
+  <div class="house" id="house-lahata">
+    <span class="house-num">01</span>
+    <div class="container">
+      <div class="house-block">
+        <div class="house-media">
+          <div class="gal-frame" id="frameSrub">
+            <img class="main-img" src="web/srub_02.jpg" alt="Карельский сруб — гостиная" id="srubMain">
+            <span class="gal-count" id="countSrub"></span>
+            <button class="gal-prev" data-gal="srub" aria-label="Назад">‹</button>
+            <button class="gal-next" data-gal="srub" aria-label="Вперёд">›</button>
+          </div>
+          <div class="house-thumbs" id="srubThumbs"></div>
+        </div>
+        <div class="house-info">
+          <span class="eyebrow">Лахта · 100 м²</span>
+          <h3>Лахта</h3>
+          <div class="sub">Настоящий карельский сруб из сосны</div>
+          <div class="house-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="8" r="3.5"/><path d="M2 21c1.5-4 3-5.5 5-5.5s3.5 1.5 5 5.5"/><circle cx="17.5" cy="9.5" r="2.5"/><path d="M14.5 21c1.2-3 2.4-4.2 3.9-4.2s2.6 1.2 3.9 4.2"/></svg>Вмещает&nbsp;<b>8+1</b>&nbsp;гостей</div>
+          <p class="house-desc">Дом Лахта — настоящий карельский сруб на берегу Онежского озера, в тихой старинной деревне Ялгуба, в 30 км от Петрозаводска. Построен из отборного бревна карельской сосны — природного материала, который дарит тепло зимними вечерами и прохладу жарким летом. <b>Первая береговая линия: собственный оборудованный пляж</b> и закрытая охраняемая территория. Простор для 8+1 человека: просторная гостиная с камином, объединённая со столовой, две светлые спальни, баня, веранда с панорамным видом на озеро.</p>
+          <ul class="house-feats" id="srubFeats"></ul>
+          <div class="house-spec">
+            <div><span>Площадь</span><b>100 м²</b></div>
+            <div><span>Гостей</span><b>8+1</b></div>
+            <div><span>Спальни</span><b>2</b></div>
+            <div><span>Свой пляж</span><b>первая линия</b></div>
+          </div>
+          <div class="avail-box" data-apt="372112" data-name="Лахта"><div class="avail-head">Свободные даты <span class="avail-live"></span></div><div class="avail-months"></div></div>
+          <div class="house-actions">
+            <a class="btn btn-solid" href="#booking">Забронировать Лахту</a>
+            <a class="btn btn-line" href="#tour" data-tour="srub">3D-тур по дому</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- RAUNI -->
+  <div class="house" id="house-rauni">
+    <span class="house-num">02</span>
+    <div class="container">
+      <div class="house-block rev">
+        <div class="house-info">
+          <span class="eyebrow">Лодж · 55 м²</span>
+          <h3>Rauni</h3>
+          <div class="sub">Богиня-мать · закаты и северное сияние</div>
+          <div class="house-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="8" r="3.5"/><path d="M2 21c1.5-4 3-5.5 5-5.5s3.5 1.5 5 5.5"/><circle cx="17.5" cy="9.5" r="2.5"/><path d="M14.5 21c1.2-3 2.4-4.2 3.9-4.2s2.6 1.2 3.9 4.2"/></svg>Вмещает&nbsp;<b>4+1</b>&nbsp;гостей</div>
+          <p class="house-desc">Уникальный лодж Rauni с панорамным остеклением — в самом сердце Карелии, в уголке нетронутой природы на берегу Онежского озера, всего в 20 км от Петрозаводска. Первый этаж — раскладной диван и кухня, на мансардном этаже — двуспальная кровать с ортопедическим матрасом.</p>
+          <ul class="house-feats" id="rauniFeats"></ul>
+          <div class="house-spec">
+            <div><span>Площадь</span><b>55 м²</b></div>
+            <div><span>Гостей</span><b>4+1</b></div>
+            <div><span>Спальни</span><b>2 уровня</b></div>
+            <div><span>Северное сияние</span><b>видно ночью</b></div>
+          </div>
+          <div class="avail-box" data-apt="372110" data-name="Rauni"><div class="avail-head">Свободные даты <span class="avail-live"></span></div><div class="avail-months"></div></div>
+          <div class="house-actions">
+            <a class="btn btn-solid" href="#booking">Забронировать Rauni</a>
+            <a class="btn btn-line" href="#tour" data-tour="rauni">3D-тур по дому</a>
+          </div>
+        </div>
+        <div class="house-media">
+          <div class="gal-frame" id="frameRauni">
+            <img class="main-img" src="web/rauni_07.jpg" alt="Rauni — лодж снаружи" id="rauniMain">
+            <span class="gal-count" id="countRauni"></span>
+            <button class="gal-prev" data-gal="rauni" aria-label="Назад">‹</button>
+            <button class="gal-next" data-gal="rauni" aria-label="Вперёд">›</button>
+          </div>
+          <div class="house-thumbs" id="rauniThumbs"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UKKO -->
+  <div class="house" id="house-ukko">
+    <span class="house-num">03</span>
+    <div class="container">
+      <div class="house-block">
+        <div class="house-media">
+          <div class="gal-frame" id="frameUkko">
+            <img class="main-img" src="web/ukko_21.jpg" alt="Ukko — гостиная" id="ukkoMain">
+            <span class="gal-count" id="countUkko"></span>
+            <button class="gal-prev" data-gal="ukko" aria-label="Назад">‹</button>
+            <button class="gal-next" data-gal="ukko" aria-label="Вперёд">›</button>
+          </div>
+          <div class="house-thumbs" id="ukkoThumbs"></div>
+        </div>
+        <div class="house-info">
+          <span class="eyebrow">Лодж · 75 м²</span>
+          <h3>Ukko</h3>
+          <div class="sub">Карельский громовержец · простор для компании</div>
+          <div class="house-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="8" r="3.5"/><path d="M2 21c1.5-4 3-5.5 5-5.5s3.5 1.5 5 5.5"/><circle cx="17.5" cy="9.5" r="2.5"/><path d="M14.5 21c1.2-3 2.4-4.2 3.9-4.2s2.6 1.2 3.9 4.2"/></svg>Вмещает&nbsp;<b>6+1</b>&nbsp;гостей</div>
+          <p class="house-desc">Уникальный лодж Ukko с панорамным остеклением — в живописнейшем месте Карелии, в 20 км от Петрозаводска и в 500 м от горнолыжного курорта Ялгора. Простор для 6+1 человек: две двуспальные кровати и раскладной диван. Панорамные окна открывают закаты над озером, а ночью — звёздное небо и часто <b>северное сияние</b>. У дома выход к воде: свой причал, рыбалка, бобры и утки приходят в гости. Камин с дровами, бочка Фурако на террасе. Мы на связи по любому вопросу.</p>
+          <ul class="house-feats" id="ukkoFeats"></ul>
+          <div class="house-spec">
+            <div><span>Площадь</span><b>75 м²</b></div>
+            <div><span>Гостей</span><b>6+1</b></div>
+            <div><span>Спальни</span><b>2 + диван</b></div>
+            <div><span>До Ялгоры</span><b>500 метров</b></div>
+          </div>
+          <div class="avail-box" data-apt="372115" data-name="Ukko"><div class="avail-head">Свободные даты <span class="avail-live"></span></div><div class="avail-months"></div></div>
+          <div class="house-actions">
+            <a class="btn btn-solid" href="#booking">Забронировать Ukko</a>
+            <a class="btn btn-line" href="#tour" data-tour="ukko">3D-тур по дому</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- YARVI -->
+  <div class="house" id="house-yarvi">
+    <span class="house-num">04</span>
+    <div class="container">
+      <div class="house-block rev">
+        <div class="house-info">
+          <span class="eyebrow">Сруб · у воды</span>
+          <h3>Ярви</h3>
+          <div class="sub">«Озеро» по-карельски — младший дом комплекса</div>
+          <p class="house-desc"><b>Ярви</b> — четвёртый дом комплекса, названный в честь Онежского озера, которое по-карельски звучит как «ярви». Настоящий сруб из карельской сосны на первой линии у воды: дерево, панорамное остекление и вид на озеро. Фотографии появятся совсем скоро — успейте забронировать первым.</p>
+          <ul class="house-feats" id="yarviFeats"></ul>
+          <div class="house-spec">
+            <div><span>Тип</span><b>сруб у воды</b></div>
+            <div><span>Имя</span><b>«озеро» по-карельски</b></div>
+            <div><span>Фото</span><b>совсем скоро</b></div>
+          
+          </div>
+          <div class="avail-box"><div class="avail-head">Свободные даты</div><p class="avail-soon">Дом готовится к сдаче — свободные даты появятся здесь же. Уточнить: +7 911 414 83 21</p></div>
+          <div class="house-actions">
+            <a class="btn btn-solid" href="tel:+79114148321">Спросить о Ярви</a>
+            <a class="btn btn-line" href="#booking">Забронировать готовые дома</a>
+          </div>
+        </div>
+        <div class="house-media">
+          <div class="soon-frame">
+            
+            <svg viewBox="0 0 640 400" role="img" aria-label="Дом Ярви — сруб у воды">
+              <defs>
+                <linearGradient id="skyY" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#0a0d10"/>
+                  <stop offset="1" stop-color="#1a222b"/>
+                </linearGradient>
+                <linearGradient id="lakeY" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#101820"/>
+                  <stop offset="1" stop-color="#0a0e12"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="400" fill="url(#skyY)"/>
+              <circle cx="520" cy="86" r="30" fill="none" stroke="rgba(217,160,91,.75)" stroke-width="1.6"/>
+              <circle cx="520" cy="86" r="38" fill="none" stroke="rgba(217,160,91,.18)" stroke-width="1"/>
+              <g stroke="rgba(217,160,91,.45)" stroke-width="1.2" stroke-linecap="round">
+                <path d="M90 74l2.5 7M150 48l2.5 7M210 88l2.5 7M110 134l2.5 7M300 62l2.5 7M560 144l2.5 7M600 94l2.5 7M70 170l2.5 7"/>
+              </g>
+              <g fill="none" stroke="rgba(217,160,91,.5)" stroke-width="1.6" stroke-linejoin="round">
+                <path d="M70 250l-22 46h44z"/><path d="M70 232l-18 38h36z"/><path d="M70 216l-14 30h28z"/><path d="M70 200l-10 22h20z"/><rect x="67" y="294" width="6" height="26"/>
+                <path d="M578 252l-24 48h48z"/><path d="M578 232l-19 40h38z"/><path d="M578 214l-15 32h30z"/><rect x="575" y="298" width="6" height="22"/>
+              </g>
+              <path d="M0 322h640" stroke="rgba(217,160,91,.3)" stroke-width="1.4"/>
+              <rect y="322" width="640" height="78" fill="url(#lakeY)"/>
+              <g stroke="rgba(217,160,91,.35)" stroke-width="1.4" fill="none" stroke-linecap="round">
+                <path d="M60 348q20-10 40 0t40 0M340 372q20-10 40 0t40 0M500 340q20-10 40 0t40 0"/>
+              </g>
+              <g fill="none" stroke="rgba(217,160,91,.85)" stroke-width="2" stroke-dasharray="12 9" stroke-linecap="round">
+                <path d="M240 322V186h150v136"/>
+                <path d="M228 194l87-78 97 78"/>
+                <path d="M240 322h150"/>
+              </g>
+              <g stroke="rgba(217,160,91,.4)" stroke-width="1.4" stroke-dasharray="6 7">
+                <path d="M268 322V214h104v108M315 214v108"/>
+              </g>
+              <circle cx="315" cy="254" r="26" stroke="rgba(217,160,91,.7)" stroke-width="1.6" fill="none"/>
+              <path d="M315 234v40M300 254h30" stroke="rgba(217,160,91,.5)" stroke-width="1.2"/>
+              <path d="M376 322V250h26v72" stroke="rgba(217,160,91,.55)" stroke-width="1.4" stroke-dasharray="8 8" fill="none"/>
+            </svg>
+            <span class="soon-tag">сруб · дерево · вид на воду</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </section>
+
+<!-- ===== 3D TOUR ===== -->
+<section class="tour section" id="tour">
+  <div class="container">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Панорамный тур</span>
+        <h2 class="section-title">Почувствуйте дом<br>ещё до приезда</h2>
+        <p class="section-sub">Вращайте панораму, переключайте комнаты и дома — посмотрите, как выглядит жизнь у Онежского озера. Живой 3D-тур из реальных фотографий, без виртуальных картинок.</p>
+        <p class="lead" style="margin-top:20px">Ukko → гостиная у камина, Rauni → кухня с видом на закат, Лахта → настоящий карельский сруб из сосны. Наведите, потяните — панорама движется за вами.</p>
+        <div class="house-actions" style="margin-top:34px">
+          <a class="btn btn-ghost" href="#booking">Забронировать</a>
+        </div>
+      </div>
+      <div>
+        <div class="tour-switch" id="tourSwitch">
+          <button data-set="ukko" class="active">Ukko</button>
+          <button data-set="rauni">Rauni</button>
+          <button data-set="srub">Лахта</button>
+        </div>
+        <div class="tour-stage" id="tourStage">
+          <div class="grab-hint">← Потяните, чтобы вращать →</div>
+          <img id="tourImg" src="web/ukko_21.jpg" alt="Панорама Ukko" draggable="false">
+          <div class="tour-caption" id="tourCaption">Гостиная с камином</div>
+          <button class="prev" id="tourPrev" aria-label="Назад">←</button>
+          <button class="next" id="tourNext" aria-label="Вперёд">→</button>
+          <div class="dots" id="tourDots"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"></div>
+
+<!-- ===== VIDEO TOUR ===== -->
+<section class="video section" id="video">
+  <div class="container">
+    <div class="wrap">
+      <span class="eyebrow" style="text-align:center;display:block">Видео-тур</span>
+      <h2 class="section-title" style="text-align:center">Смотрите жизнь у Онежского озера</h2>
+      <p class="section-sub" style="text-align:center">Полное видео о домах, природе и атмосфере места — до приезда</p>
+      <div class="video-grid">
+        <div style="position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(217,160,91,.35);box-shadow:0 30px 70px rgba(0,0,0,.45);background:#000">
+          <iframe src="https://rutube.ru/play/embed/2bf5636770f03dedd952caf7817bfd54" width="100%" height="100%" style="position:absolute;inset:0;border:0" allowfullscreen allow="autoplay; fullscreen; picture-in-picture" loading="lazy" title="Видео-тур по гостевому комплексу Лахта & Ярви"></iframe>
+        </div>
+        <div style="position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(217,160,91,.35);box-shadow:0 30px 70px rgba(0,0,0,.45);background:#000">
+          <iframe src="https://rutube.ru/play/embed/7038eed29249f712a7a596de29c93bcd" width="100%" height="100%" style="position:absolute;inset:0;border:0" allowfullscreen allow="autoplay; fullscreen; picture-in-picture" loading="lazy" title="Лахта & Ярви: Рауни и Укко — аренда дома в Карелии"></iframe>
+        </div>
+      </div>
+      <div style="position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(217,160,91,.35);box-shadow:0 30px 70px rgba(0,0,0,.45);background:#000;margin-top:22px">
+        <iframe src="https://vk.com/video_ext.php?oid=-224716029&amp;id=456239073&amp;hash=ad9ca0af75015400" width="100%" height="100%" style="position:absolute;inset:0;border:0" allowfullscreen allow="autoplay; fullscreen; picture-in-picture" loading="lazy" title="Лахта & Ярви — видео во ВКонтакте"></iframe>
+      </div>
+      <p class="video-more">Больше видео — в нашей группе <a href="https://vk.com/laxtayarvi105" target="_blank" rel="noopener">ВКонтакте</a> и на канале <a href="https://rutube.ru/channel/50532784/" target="_blank" rel="noopener">Rutube</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NATURE ===== -->
+<section class="nature section" id="nature">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Окружение</span>
+    <h2 class="section-title" style="text-align:center">Мы позаботились обо всём</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Всё, чтобы вы наслаждались неповторимым отдыхом каждую проведённую здесь минуту.</p>
+    <div class="serv-grid">
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 12c0-4 3-7 7-7s7 3 7 7"/><path d="M3 12h18"/><path d="M5 21c2-2 4-2 6-2s4 0 6 2" stroke-linecap="round"/></svg><h4>Прокат лодок</h4><p>Катание и рыбалка на лодках бесплатны для гостей в любое время. К неповторимой встрече рассвета — приличный улов.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 15c3-6 5-10 8-10s5 4 8 10"/><path d="M2 15h20"/><path d="M7 15c0 2 2 4 5 4s5-2 5-4" stroke-linecap="round"/></svg><h4>Рыбная ловля</h4><p>В нашем заливе обитают представители большинства водоёмов Карелии — 47 видов рыб. Клёв гарантирован практически всегда.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M13 3c2 3 4 5 4 9a5 5 0 0 1-10 0c0-2 1-4 2-6"/><path d="M12 21c-3 0-5-1.5-5-3s2-3 5-3 5 1.5 5 3-2 3-5 3z"/></svg><h4>Зимние виды спорта</h4><p>Напротив — центр активного отдыха Ялгора: кресельный подъёмник, 400-метровый горнолыжный спуск с перепадом до 100 м, лыжные трассы, учебный склон.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c2.5 3.5 5 5.5 5 9a5 5 0 0 1-10 0c0-1.5.6-3 1.5-4.3M12 3v9"/><path d="M8 17c1.2-1.5 2.8-2.5 4-3.5 1.2 1 2.8 2 4 3.5" stroke-linecap="round"/></svg><h4>Бочка Фурако</h4><p>В лоджах Ukko и Rauni на террасах установлены бани-бочки Фурако из лиственницы. Расслабляют мышцы, лечат суставы, нормализуют обмен веществ. (за доп. плату)</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 15h18l-2 6H5l-2-6z"/><path d="M5 15a7 7 0 0 1 14 0"/><path d="M12 8V5"/><path d="M10 3h4"/></svg><h4>Барбекю</h4><p>Угостите друзей мясом, рыбой или овощами, приготовленными на природе. Зона барбекю оборудована всем необходимым и бесплатна для гостей.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 12h2l3-8 4 10 3-6 2 4h6"/><path d="M4 21h16" stroke-linecap="round"/></svg><h4>Ещё в каждом доме</h4><p>Полностью укомплектованная кухня, Wi-Fi, телевизор, терраса с деревянной мебелью, бесплатная парковка, постельное бельё и финальная уборка включены.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 9l8-5 8 5v10H4V9z"/><path d="M9 19v-6h6v6"/><path d="M2 19h20" stroke-linecap="round"/></svg><h4>Белая ферма</h4><p>Семейный зоопарк рядом с Ялгорой: альпаки, козы, олени и мастер-классы. Гости с детьми просят сюда вернуться.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c2 3 4 5.5 4 9a4 4 0 0 1-8 0c0-3.5 2-6 4-9z"/><path d="M8.5 15.5c1 .9 2.2 1.4 3.5 1.4s2.5-.5 3.5-1.4"/><path d="M7 19h10M8 22h8" stroke-linecap="round"/></svg><h4>Ботанический сад и Чёртов стул</h4><p>Скала Чёртов стул с видом на Онего и Ботанический сад ПетрГУ с экзотическими растениями — в получасе езды.</p></div>
+      <div class="serv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 6h16v10H4z"/><path d="M8 16v3M16 16v3M12 16v3"/><path d="M9 9h6M9 11.5h4" stroke-linecap="round"/></svg><h4>Досуг дома</h4><p>Монополия, бильярд, покер, книги и раскраски для детей — вечера у камина пролетают незаметно. Караоке по запросу.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Фотогалерея</span>
+    <h2 class="section-title" style="text-align:center">Карелия в кадре</h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"></div>
+
+<!-- ===== SIGHTS (достопримечательности) ===== -->
+<section class="sights section" id="sights">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Что посмотреть рядом</span>
+    <h2 class="section-title" style="text-align:center">Карелия, которую стоит увидеть</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">От водопадов до островов-музеев — главные места региона в часе-трёх от Ялгубы.</p>
+    <div class="slider">
+      <div>
+        <div class="sights-media" id="sMedia">
+          <img loading="lazy" id="sImg" src="web/sights/kivach.jpg" alt="Водопад Кивач">
+          <span class="s-count" id="sCount">1 / 5</span>
+        </div>
+        <div class="sights-nav">
+          <button class="arr" id="sPrev" aria-label="Предыдущая достопримечательность"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="18" height="18"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="arr" id="sNext" aria-label="Следующая достопримечательность"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="18" height="18"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="sights-dots" id="sDots"></div>
+        </div>
+      </div>
+      <div class="sights-info">
+        <div class="s-num" id="sNum">01</div>
+        <h3 id="sName">Кивач</h3>
+        <div class="s-sub" id="sSub">Второй по величине равнинный водопад Европы</div>
+        <p class="s-desc" id="sDesc">В 80 километрах от Ялгубы Суна обрушивается четырьмя каскадами с десятиметровой высоты, среди заповедных сосен. Рядом — музей природы заповедника «Кивач» и коллекция дендрария.</p>
+        <div class="s-dist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3" stroke-linecap="round"/></svg><span id="sDist">80 км · 1 час на автомобиле</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"></div>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Отзывы гостей</span>
+    <h2 class="section-title" style="text-align:center">Наши гости — рейтинг 5.0</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Реальные отзывы постояльцев с платформ бронирования.</p>
+    <div class="rev-grid">
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Отличный дом. Бронировал на время гонки в Ялгоре. У дома есть выход в воду — я просто переплывал в Ялгору самостоятельно. Дом уединённый, соседей не видно. Реальный способ почувствовать slow life.</p>
+        <div class="rev-who"><b>Илья</b><span>Ukko · июнь 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Классный домик: уютно, тепло, камин — загляденье! Посмотрели на бобров, половили рыбку прямо с причала, поплавали на лодке по озеру. К дому приходили утки. Интернет работает хорошо.</p>
+        <div class="rev-who"><b>Сергей</b><span>Ukko · май 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Провели в доме двое суток — остались всем довольны! Дом уютный, чистый, есть всё необходимое. Красивое место на природе, прямо на озере.</p>
+        <div class="rev-who"><b>Екатерина</b><span>Ukko · апрель 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Прекрасное тихое место для уединения с природой. Доброжелательный хозяин. Рекомендую!</p>
+        <div class="rev-who"><b>Дарья</b><span>Rauni · июнь 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Отличное место для отдыха, очень добрый и отзывчивый хозяин! Приезжаем в этот домик второй раз и приедем обязательно ещё.</p>
+        <div class="rev-who"><b>Александр Носырев</b><span>Rauni · май 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Отдыхали с 28 по 30 марта — всё понравилось: чисто, уютно, красиво. Всё необходимое есть. Воспользовались чаном — это кайф. Ребёнок не хотел уезжать.</p>
+        <div class="rev-who"><b>Руслан</b><span>Rauni · апрель 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Отличное место. Дом очень комфортный. А вид с веранды на озеро выше всех похвал. Спасибо хозяину.</p>
+        <div class="rev-who"><b>Мария</b><span>Лахта · май 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Хотим поблагодарить Алексея за прекрасный, уютный дом, в котором есть абсолютно всё для отдыха! Добродушный приём хозяина. Теперь знаем место-фаворит для нашей большой семьи.</p>
+        <div class="rev-who"><b>Абонент</b><span>Лахта · март 2026</span></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg></div>
+        <p class="rev-text">Отличный дом, хороший хозяин Алексей. Всё необходимое имеется для комфортного отдыха, чисто и уютно. Отличное место, чтобы отдохнуть от городской суеты. Ещё вернёмся снова.</p>
+        <div class="rev-who"><b>Лидка Иванова</b><span>Лахта · январь 2026</span></div>
+      </div>
+    </div>
+    <div style="text-align:center">
+      <span class="superhost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg>Суперхозяин на Яндекс Путешествиях · бережно относится к гостям</span>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"></div>
+
+<!-- ===== EXTRAS ===== -->
+<section class="extras section" id="extras">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Развлечения</span>
+    <h2 class="section-title" style="text-align:center">Что можно добавить к отдыху</h2>
+    <div class="extra-grid">
+      <div class="extra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8.5C5 6.6 7 5.2 12 5.2s7 1.4 7 3.3v8.6c0 1.9-2 3.3-7 3.3s-7-1.4-7-3.3V8.5z"/><path d="M5 11.5h14M5 15h14"/><path d="M9 2.4c-.7.6-.7 1.5 0 2.1M13 2.4c-.7.6-.7 1.5 0 2.1M17 2.4c-.7.6-.7 1.5 0 2.1" stroke-linecap="round"/></svg><span class="name">Бочка Фурако</span><span class="price">5 000 ₽</span></div>
+      <div class="extra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 14h18l-2.6 5H5.6L3 14z"/><path d="M6 19.5c1.2-1 2.4-1 3.6 0s2.4 1 3.6 0 2.4-1 3.6 0" stroke-linecap="round"/><path d="M7.5 14l1.3-5.5M8.8 8.5c.9.5 1.5 1.3 1.7 2.3"/><path d="M15.5 14l3.8-6.5M19.3 7.5c.9.4 1.4 1.3 1.6 2.4" stroke-linecap="round"/></svg><span class="name">Весельная лодка</span><span class="price">2 000 ₽/сутки</span></div>
+      <div class="extra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 21L14.5 9.5"/><path d="M14.5 9.5l3.8-2.9"/><path d="M18.3 6.6c0 2.6-2.2 3.9-2.2 6.4"/><path d="M16.1 12.7c.9 0 1.6.4 1.6 1s-.7 1-1.6 1-1.6-.4-1.6-1 .7-1 1.6-1z"/><path d="M11 20.5c-2.1 0-3.6-1.2-3.6-2.8 0-1.6 1.5-2.8 3.6-2.8s3.6 1.2 3.6 2.8c0 1.6-1.5 2.8-3.6 2.8z"/><path d="M8 17.7l-2.4-1.6M8 17.7l-2.2 1.8"/></svg><span class="name">Рыбалка на катере</span><span class="price">7 000 ₽/час</span></div>
+      <div class="extra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 21v-9.5c0-2 1-4 3-5.2"/><path d="M18 21v-9.5c0-2-1-4-3-5.2"/><path d="M5 7h14"/><path d="M8 7V4h8v3"/><path d="M12 16.8c-1.7 0-2.8-1.2-2.8-2.8 0-1.6 1.5-2.6 2.8-3.7 1.3 1.1 2.8 2.1 2.8 3.7 0 1.6-1.1 2.8-2.8 2.8z"/><path d="M10 14.6h4M10 16.8h4"/></svg><span class="name">Экскурсии по Карелии</span><span class="price">по договорённости</span></div>
+      <div class="extra"><span class="name">Лодочный мотор</span><span class="price">4 000 ₽/сутки</span></div>
+      <div class="extra"><span class="name">Сапборд</span><span class="price">1 000 ₽/сутки</span></div>
+      <div class="extra"><span class="name">Велосипеды</span><span class="price">1 000 ₽/сутки</span></div>
+      <div class="extra"><span class="name">Рыбалка с егерем</span><span class="price">по договорённости</span></div>
+      <div class="extra"><span class="name">Экскурсии по Карелии</span><span class="price">по договорённости</span></div>
+      <div class="extra"><span class="name">Питомец</span><span class="price">+3 000 ₽/бронь</span></div>
+      <div class="extra"><span class="name">Залог за дом</span><span class="price">10 000 ₽</span></div>
+    </div>
+    <p class="extra-note">Онежское озеро и окрестные леса — рыбалка, грибы, ягоды: направим, покажем, расскажем. Зимой в 700 м — горнолыжный курорт Ялгора.</p>
+  </div>
+</section>
+
+<!-- ===== TROPHY (трофеи гостей) ===== -->
+<section class="trophy section" id="trophy">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Рыбалка</span>
+    <h2 class="section-title" style="text-align:center">Трофеи наших гостей</h2>
+    <p class="trophy-sub">Онежское озеро — около 50 видов рыбы: щука, судак, сиг, хариус, налим, лосось. Вот что уже вытащили из наших вод гости комплекса.</p>
+    <div class="trophy-grid">
+      <figure class="tr-big"><img src="web/trophy/trophy5.jpg" alt="Щука, пойманная на Онежском озере на закате" loading="lazy"><figcaption>Щука на вечернем озере · гость Дмитрия, август</figcaption></figure>
+      <figure><img src="web/trophy/trophy1.jpg" alt="Трофейная щука и спиннинг на палубе катера" loading="lazy"><figcaption>Улов дня и спиннинг · палуба катера</figcaption></figure>
+      <figure><img src="web/trophy/trophy2.jpg" alt="Гость держит щуку над водой" loading="lazy"><figcaption>Поймал — сфотографировал — отпустил</figcaption></figure>
+      <figure><img src="web/trophy/trophy4.jpg" alt="Сеть с уловом на воде" loading="lazy"><figcaption>Выход с егерем · полный садок</figcaption></figure>
+      <figure><img src="web/trophy/trophy3.jpg" alt="Окунь с берега" loading="lazy"><figcaption>Окунь прямо от причала · даже дети справляются</figcaption></figure>
+    </div>
+    <div class="trophy-cta">
+      <a class="btn btn-line" href="#booking">Поймать свою →</a>
+      <span class="trophy-hint">Катер с гидом — 7 000 ₽/час · снасти включены</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACTIVE (активный отдых) ===== -->
+<section class="section" id="active" style="background:var(--bg)">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Активный отдых</span>
+    <h2 class="section-title" style="text-align:center">Онежское озеро — ваш маршрут</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Рыбалка на катере с гидом, велопрогулки по заповедным местам и зимние забавы — всё устроим, покажем и расскажем.</p>
+    <div class="act-grid">
+      <div class="act-card">
+        <div class="act-media"><img src="web/boat_fishing.jpg" alt="Рыбалка на катере на Онежском озере" loading="lazy"></div>
+        <div class="act-body">
+          <h4>Рыбалка на катере</h4>
+          <p>Троллинговая и спиннинговая рыбалка с опытным гидом. В Онежском озере около 50 видов рыб: сиг, судак, хариус, налим, щука, окунь, ряпушка, лосось. Каютный катер 7,5 м, снаряжение включено.</p>
+          <div class="act-price">7 000 ₽/час<small>капитан-гид, топливо и снаряжение включены · до 6 гостей</small></div>
+        </div>
+      </div>
+      <div class="act-card">
+        <div class="act-media"><img src="web/bike_sunset.jpg" alt="Велосипедная прогулка на закате" loading="lazy"></div>
+        <div class="act-body">
+          <h4>Прокат велосипедов</h4>
+          <p>Свежий воздух, живописные пейзажи и велосипед — идеальный отдых, который укрепляет здоровье. В наличии четыре скоростных велосипеда.</p>
+          <div class="act-price">1 000 ₽/сутки<small>4 скоростных велосипеда</small></div>
+        </div>
+      </div>
+      <div class="act-card">
+        <div class="act-media"><img src="web/winter_house.jpg" alt="Дом Лахта и Ярви зимой" loading="lazy"></div>
+        <div class="act-body">
+          <h4>Зима в Лахта &amp; Ярви</h4>
+          <p>Санки, прогулки по снежному лесу, подлёдная рыбалка и северное сияние. В 700 метрах — горнолыжный курорт Ялгора с подъёмником и трассами.</p>
+          <div class="act-price">в любой сезон<small>санки, коньки и термос — с собой, остальное найдёте дома</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"></div>
+
+<!-- ===== LOCATION ===== -->
+<section class="location section" id="location">
+  <div class="container">
+    <span class="eyebrow">Как добраться</span>
+    <h2 class="section-title">На берегу Ялгубы,<br>в 20 минутах от Петрозаводска</h2>
+    <div class="loc-grid">
+      <div class="loc-map">
+        <iframe src="https://yandex.ru/map-widget/v1/?oid=202224905359&z=16" loading="lazy" title="Карта — Ялгуба"></iframe>
+      </div>
+      <div class="loc-card">
+        <span class="eyebrow">Адрес</span>
+        <h3 style="font-size:30px;margin:14px 0 4px">д. Ялгуба, ул. Садовая, д. 1</h3>
+        <div class="sub" style="font-family:var(--serif);font-style:italic;color:var(--amber);font-size:15px">Республика Карелия · Прионежский район</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>От Петрозаводска — около 20 минут на автомобиле по Прионежскому шоссе.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="8" r="3.5"/><path d="M2 21c1.5-4 3-5.5 5-5.5s3.5 1.5 5 5.5"/><circle cx="17.5" cy="9.5" r="2.5"/><path d="M14.5 21c1.2-3 2.4-4.2 3.9-4.2s2.6 1.2 3.9 4.2"/></svg>Три дома на выбор: Ukko на 6+1 гостей, Rauni на 4+1, Лахта на 8+1 — бронь целиком, дом только ваш.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 12h18"/><path d="M5 5l3 3M19 5l-3 3M5 19l3-3M19 19l-3-3"/></svg>К пирсу на территории можно пришвартовать свой катер или яхту.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c2.5 3.5 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2.5-5.5 5-9z"/><path d="M8.5 14a3.5 3.5 0 0 0 7 0"/></svg>Закаты над Онежским озером видны прямо с террасы — вечером это главное шоу.</li>
+        </ul>
+        <a class="btn btn-line" target="_blank" rel="noopener" href="https://yandex.ru/maps/org/lakhta_yarvi/202224905359">Открыть в Яндекс.Картах</a>
+      </div>
+    </div>
+    <div class="k-map">
+      <div class="k-title">Карелия и её главные места</div>
+      <div class="k-grid">
+        <div class="k-canvas">
+          <svg viewBox="0 0 400 380" role="img" aria-label="Карта Карелии: нажмите на точку, чтобы увидеть описание места">
+            <path class="k-shape" d="M56 12 L132 5 L212 9 L278 15 L344 36 L362 112 L354 192 L332 242 L306 272 L262 308 L212 334 L162 350 L108 352 L58 328 L38 248 L30 168 L42 88 Z"/>
+            <g class="k-marker" data-key="kivach" role="button" tabindex="0" aria-label="Кивач">
+              <circle class="k-pulse k-pulse-anim" cx="200" cy="196" r="4"/>
+              <circle class="k-dot" cx="200" cy="196" r="3.4"/>
+              <text class="k-label" x="209" y="199">Кивач</text>
+            </g>
+            <g class="k-marker" data-key="marcial" role="button" tabindex="0" aria-label="Марциальные воды">
+              <circle class="k-pulse k-pulse-anim" cx="215" cy="226" r="4"/>
+              <circle class="k-dot" cx="215" cy="226" r="3.4"/>
+              <text class="k-label" x="224" y="229">Марциальные воды</text>
+            </g>
+            <g class="k-marker" data-key="ruskeala" role="button" tabindex="0" aria-label="Рускеала">
+              <circle class="k-pulse k-pulse-anim" cx="78" cy="266" r="4"/>
+              <circle class="k-dot" cx="78" cy="266" r="3.4"/>
+              <text class="k-label" x="26" y="258">Рускеала</text>
+            </g>
+            <g class="k-marker" data-key="valaam" role="button" tabindex="0" aria-label="Валаам">
+              <circle class="k-pulse k-pulse-anim" cx="112" cy="320" r="4"/>
+              <circle class="k-dot" cx="112" cy="320" r="3.4"/>
+              <text class="k-label" x="120" y="305">Валаам</text>
+            </g>
+            <g class="k-marker" data-key="kizhi" role="button" tabindex="0" aria-label="Кижи">
+              <circle class="k-pulse k-pulse-anim" cx="282" cy="230" r="4"/>
+              <circle class="k-dot" cx="282" cy="230" r="3.4"/>
+              <text class="k-label" x="292" y="233">Кижи</text>
+            </g>
+            <g class="k-marker active" data-key="home" role="button" tabindex="0" aria-label="Ялгуба, Лахта и Ярви">
+              <circle class="k-pulse k-pulse-anim" cx="250" cy="258" r="5"/>
+              <circle class="k-home" cx="250" cy="258" r="3.6"/>
+              <text class="k-label hl" x="259" y="262">Ялгуба · Лахта &amp; Ярви</text>
+            </g>
+          </svg>
+          <div class="k-hint">Нажмите на <b>точку</b> на карте — покажем фото и расскажем о месте</div>
+        </div>
+        <div class="k-detail">
+          <img id="kImg" src="web/ukko_21.jpg" alt="Лахта и Ярви — дома на берегу Онежского озера">
+          <div class="k-info">
+            <div class="k-name" id="kName">Ялгуба · Лахта &amp; Ярви</div>
+            <p class="k-desc" id="kDesc">Три дома на берегу залива Ялгуба Онежского озера: лоджи Ukko и Rauni с панорамным остеклением и карельский сруб Лахта на первой береговой линии. В 20 минутах от Петрозаводска.</p>
+            <div class="k-dist" id="kDist">дома на берегу Онежского озера</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"></div>
+
+<!-- ===== BOOKING ===== -->
+<!-- ===== SOCIALS ===== -->
+<section class="socials section" id="socials">
+  <div class="container">
+    <span class="eyebrow center" style="width:100%;justify-content:center">Мы в соцсетях</span>
+    <h2 class="section-title" style="text-align:center">Присоединяйтесь</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Новости, свежие видео и жизнь комплекса у воды — в наших сообществах.</p>
+    <div class="socials-grid">
+      <a class="soc-card" href="https://vk.com/laxtayarvi105" target="_blank" rel="noopener">
+        <span class="soc-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.45 2.073-5.45h-3.295c-.603 0-.828.362-1.121.843-.358.587-1.077 2.143-2.42 3.47-1.226 1.208-1.899.879-2.059-.523-.033-.79-.152-3.175-.152-3.175-.198-.824-.715-1.225-1.365-1.225H9.746c-.591 0-.861.344-.861.751 0 .834 1.158 1.67 1.694 2.58.35.743.44 1.576.44 1.576.5 2.36 1.604 3.494 2.143 3.494.392 0 .574-.588.574-.588l.067-2.119c.049-1.497.111-1.777-.418-1.777-.297 0-.805.148-1.191.374-.592-.646-.94-1.4-.94-1.4.497-.367.902-.875 1.236-1.506 1.166-2.155.896-3.234.492-3.234-.312 0-.74.373-1.236.373h-1.06c-.66 0-.965.138-1.159.474-.382.661.86 1.784 1.538 3.009 1.128 2.046 1.558 3.59 1.558 4.164 0 .43-.218.685-.581.685-.55 0-1.66-1.748-2.74-3.695-.63-1.143-1.238-2.05-1.75-2.05-.332 0-.772.166-1.173.5-.573-.42-1.1-1.02-1.486-1.728-.26-.474-.676-.634-1.1-.634H3.84c-.82 0-1.276.485-1.276.926 0 .483.433 1.557 2.366 3.936 1.58 1.956 3.471 3.02 5.02 3.086 1.179.054 1.174.909 1.174.909l.022 1.555c.022.817.55.892 1.016.892z"/></svg></span>
+        <span class="soc-txt"><span class="soc-name">ВКонтакте</span><span class="soc-desc">Новости, акции и ответы на вопросы — пишите нам</span></span>
+        <span class="soc-go">Присоединиться →</span>
+      </a>
+      <a class="soc-card" href="https://rutube.ru/channel/50532784/" target="_blank" rel="noopener">
+        <span class="soc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="soc-txt"><span class="soc-name">Rutube</span><span class="soc-desc">Видео-туры и ролики о жизни у Онежского озера</span></span>
+        <span class="soc-go">Смотреть →</span>
+      </a>
+      <a class="soc-card" href="https://t.me/+79114148321" target="_blank" rel="noopener">
+        <span class="soc-ico" style="color:#37aee2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.2-1-.7-1.8-1.6-1.4L2.7 10.1c-1 .4-1 1.9.1 2.2l4.3 1.3 1.6 5.2c.3.9 1.4 1.1 2 .4l2.3-2.4 4.3 3.2c.8.6 2 .2 2.2-.9l2.4-14.5zM8.5 12.9l8.7-5.4c.4-.2.8.3.4.6l-7.1 6.5c-.2.2-.4.5-.4.8l-.2 2.1c0 .3-.5.4-.6 0l-1.1-3.6c-.1-.4 0-.8.3-1z"/></svg></span>
+        <span class="soc-body"><span class="soc-name">Telegram</span><span class="soc-txt">Напишите нам напрямую — брони и вопросы</span></span>
+        <span class="soc-desc">Ответ в течение пары минут днём</span>
+        <span class="soc-go">НАПИСАТЬ →</span>
+      </a>
+      <a class="soc-card" href="https://wa.me/79114148321" target="_blank" rel="noopener">
+        <span class="soc-ico" style="color:#25D366"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span>
+        <span class="soc-body"><span class="soc-name">WhatsApp</span><span class="soc-txt">Быстрые сообщения — брони и вопросы</span></span>
+        <span class="soc-desc">Отвечаем в рабочее время</span>
+        <span class="soc-go">НАПИСАТЬ →</span>
+      </a>
+      <a class="soc-card" href="https://www.avito.ru/brands/94f2da54e64be4628a8454305905cd6e/all/nedvizhimost?categoryId=4&item_type=str_trx&params%5B161295%5D=1&sellerId=943959ae47fa901d5dd2da21663a13c0" target="_blank" rel="noopener">
+        <span class="soc-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="7.2" cy="7.2" r="3.1" fill="#97cf26"/><circle cx="16.8" cy="7.2" r="3.1" fill="#0af"/><circle cx="7.2" cy="16.8" r="3.1" fill="#ff4053"/><circle cx="16.8" cy="16.8" r="3.1" fill="#c5e86c"/></svg></span>
+        <span class="soc-txt"><span class="soc-name">Авито</span><span class="soc-desc">Наш профиль и объявления — бронируйте напрямую</span></span>
+        <span class="soc-go">Открыть →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="booking section" id="booking">
+  <div class="container">
+    <div class="rc-wrap">
+      <h3 class="rc-title">Проверьте свободные даты и забронируйте онлайн</h3>
+      <p class="rc-sub">Живой календарь занятости из нашей системы бронирования: видно свободные даты и цены. Можно забронировать сразу — или оставить заявку ниже.</p>
+      <div id="hr-widget"></div>
+    </div>
+    <script type="module" src="https://homereserve.ru/widget.js"></script>
+    <script>/* --- fetch timeout helper: never let a hanging request block the page --- */
+window.__tfetch=function(url,opts){
+  opts=opts||{};
+  var ctl=('AbortController' in window)?new AbortController():null;
+  if(ctl){opts.signal=ctl.signal;}
+  var ms=opts.timeout||8000;
+  if(opts.timeout)delete opts.timeout;
+  var timer=setTimeout(function(){if(ctl)ctl.abort();},ms);
+  return fetch(url,opts).then(function(r){clearTimeout(timer);return r;},
+    function(e){clearTimeout(timer);throw e;});
+};
+</script>
+<script type="module">window.homereserve.initWidgetList({"token": "91KcJZAztf"})</script>
+    <span class="eyebrow center" style="width:100%;justify-content:center">Бронирование</span>
+    <h2 class="section-title" style="text-align:center">Забронировать дом</h2>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Оставьте заявку — мы подтвердим свободные даты и ответим на все вопросы. Дом бронируется целиком.</p>
+    <div class="form-card">
+      <form id="bookForm">
+        <div class="form-row">
+          <div class="field"><label for="bHouse">Дом</label>
+            <select id="bHouse" required>
+              <option value="Лахта (100 м², 8+1 гостей)">Лахта — 100 м², 8+1 гостей</option>
+              <option value="Ukko (75 м², 6+1 гостей)">Ukko — 75 м², 6+1 гостей</option>
+              <option value="Rauni (55 м², 4+1 гостей)">Rauni — 55 м², 4+1 гостей</option>
+              <option value="Не определился">Ещё выбираю</option>
+            </select>
+          </div>
+          <div class="field"><label for="bGuests">Гостей</label>
+            <select id="bGuests" required>
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="bIn">Заезд</label><input type="date" id="bIn" required></div>
+          <div class="field"><label for="bOut">Выезд</label><input type="date" id="bOut" required></div>
+        </div>
+        <div class="field"><label for="bName">Ваше имя</label><input type="text" id="bName" placeholder="Как к вам обращаться" required></div>
+        <div class="field"><label for="bPhone">Телефон или Telegram</label><input type="text" id="bPhone" placeholder="+7 ___ ___-__-__" required></div>
+        <div class="field"><label for="bComment">Комментарий</label><textarea id="bComment" rows="3" placeholder="Встреча, мангал, бочка Фурако, рыбалка…"></textarea></div>
+        <div class="field" style="display:none"><input type="text" id="bHp" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-solid" type="submit" style="width:100%;justify-content:center" id="bookBtn">Отправить заявку</button>
+        <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="ornament on-white" aria-hidden="true"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:20px">
+                  <img src="web/logo_128.png" loading="lazy" alt="Лахта & Ярви" style="width:44px;height:44px;object-fit:contain;border-radius:10px">
+                  <span>Лахта&nbsp;&amp;&nbsp;Ярви<small>Аренда домов в Карелии · Лахта · Ярви · Рауни · Укко</small></span>
+                </a>
+        <p>Три отдельных дома, каждый со своим участком, на берегу залива Ялгуба Онежского озера. Бронируются целиком — только вы и природа.</p>
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 104 104">
+            <defs>
+              <path id="stampPath" d="M52 6a46 46 0 1 1 0 92 46 46 0 1 1 0-92z"/>
+            </defs>
+            <circle class="st-t" cx="52" cy="52" r="50"/>
+            <circle class="st-path" cx="52" cy="52" r="45.5"/>
+            <text><textPath href="#stampPath" startOffset="0">СДЕЛАНО В КАРЕЛИИ · ЛАХТА &amp; ЯРВИ · СДЕЛАНО В КАРЕЛИИ · </textPath></text>
+            <path class="st-mark" d="M52 34l3.4 7 7.6 1.1-5.5 5.4 1.3 7.6L52 51.8l-6.8 3.6 1.3-7.6-5.5-5.4 7.6-1.1 3.4-7z"/>
+            <path class="st-mark" d="M38 66c2.8-3 6.2-4.5 10-4.5 1.6 0 3.1.3 4.6.8M52 61.5V78"/>
+            <path class="st-mark" d="M58 74c2.4-1.2 4.9-1.7 7.5-1.5"/>
+          </svg>
+        </div>
+      </div>
+      <div>
+        <h5>Навигация</h5>
+        <a href="#houses">Дома</a>
+        <a href="#tour">3D-тур</a>
+    <a href="#video">Видео</a>
+        <a href="#nature">Окружение</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Бронирование</a>
+      </div>
+      <div>
+        <h5>Контакты</h5>
+        <a href="tel:+79114148321">Хозяин Алексей · +7 911 414 83 21</a>
+        <a href="#booking">Заявка через форму — отвечаем быстро</a>
+        <a href="https://yandex.ru/maps/org/lakhta_yarvi/202224905359" target="_blank" rel="noopener">Республика Карелия, д. Ялгуба, ул. Садовая, 1</a>
+      </div>
+      <div>
+        <h5>Мы в соцсетях</h5>
+        <a href="https://vk.com/laxtayarvi105" target="_blank" rel="noopener">ВКонтакте — laxtayarvi105</a>
+        <a href="https://rutube.ru/channel/50532784/" target="_blank" rel="noopener">Rutube — канал комплекса</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Лахта &amp; Ярви. Лоджи Ukko, Rauni, сруб Лахта — и строящийся дом Ярви на Онежском озере.</span>
+      <span>Фотографии — реальные, сделаны в лоджах.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox">
+  <button class="close" id="lbClose" aria-label="Закрыть">×</button>
+  <img id="lbImg" alt="Фото">
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="web/default_data.js"></script>
+<script>
+/* ================= DATA ================= */
+const DEFAULT_FEAT_ICONS = [
+'M12 3c2.5 3.5 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2.5-5.5 5-9z',
+'M5 9l4-6 4 6M7 9v3M15 12h4M15 15h2',
+'M3 7v10M7 7v10M11 7v10M15 7v10M19 7v10',
+'M12 3c2.5 3.5 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2.5-5.5 5-9zM8.5 14a3.5 3.5 0 0 0 7 0',
+'M13 3c2 3 4 5 4 9a5 5 0 0 1-10 0c0-2 1-4 2-6M12 21c-3 0-5-1.5-5-3s2-3 5-3 5 1.5 5 3-2 3-5 3z',
+'M3 15h18l-2 6H5l-2-6zM5 15a7 7 0 0 1 14 0',
+'M4 8h16v10H4zM4 8l2-3h12l2 3M9 12h6',
+'M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z'
+];
+/* SITE = дефолт + правки с сервера (KV) */
+let SITE = JSON.parse(JSON.stringify(window.DEFAULT_DATA));
+const PHOTO_KEYS = {
+  logo128: 'web/logo_128.png', logo192: 'web/logo_192.png',
+  heroBg: 'web/ukko_24.jpg', philo: 'web/rauni_02.jpg',
+  'pano-ukko': 'web/pano_ukko.jpg', 'pano-rauni': 'web/pano_rauni.jpg', 'pano-srub': 'web/pano_srub.jpg',
+  'h-ukko-0':'web/ukko_21.jpg','h-ukko-1':'web/ukko_27.jpg','h-ukko-2':'web/ukko_23.jpg','h-ukko-3':'web/ukko_22.jpg','h-ukko-4':'web/ukko_26.jpg','h-ukko-5':'web/ukko_24.jpg','h-ukko-6':'web/ukko_25.jpg','h-ukko-7':'web/ukko_28.jpg',
+  'h-rauni-0':'web/rauni_07.jpg','h-rauni-1':'web/rauni_10.jpg','h-rauni-2':'web/rauni_01.jpg','h-rauni-3':'web/rauni_06.jpg','h-rauni-4':'web/rauni_08.jpg','h-rauni-5':'web/rauni_03.jpg','h-rauni-6':'web/rauni_04.jpg','h-rauni-7':'web/rauni_12.jpg','h-rauni-8':'web/rauni_02.jpg','h-rauni-9':'web/rauni_05.jpg',
+  'h-srub-0':'web/srub_02.jpg','h-srub-1':'web/srub_04.jpg','h-srub-2':'web/srub_03.jpg','h-srub-3':'web/srub_05.jpg','h-srub-4':'web/srub_07.jpg','h-srub-5':'web/srub_10.jpg','h-srub-6':'web/srub_09.jpg','h-srub-7':'web/srub_06.jpg','h-srub-8':'web/srub_11.jpg','h-srub-9':'web/srub_01.jpg','h-srub-10':'web/srub_08.jpg',
+  'gal-0':'web/ukko_24.jpg','gal-1':'web/ukko_21.jpg','gal-2':'web/srub_11.jpg','gal-3':'web/rauni_11.jpg','gal-4':'web/srub_02.jpg','gal-5':'web/ukko_22.jpg','gal-6':'web/rauni_03.jpg','gal-7':'web/rauni_02.jpg','gal-8':'web/srub_01.jpg','gal-9':'web/srub_08.jpg','gal-10':'web/ukko_28.jpg','gal-11':'web/srub_07.jpg',
+  's-0':'web/sights/kivach.jpg','s-1':'web/sights/kizhi.jpg','s-2':'web/sights/ruskeala.jpg','s-3':'web/sights/valaam.jpg','s-4':'web/sights/marcial.jpg',
+  'km-home':'web/ukko_21.jpg','km-kivach':'web/sights/kivach.jpg','km-kizhi':'web/sights/kizhi.jpg','km-ruskeala':'web/sights/ruskeala.jpg','km-valaam':'web/sights/valaam.jpg','km-marcial':'web/sights/marcial.jpg',
+  'act-0':'web/boat_fishing.jpg','act-1':'web/bike_sunset.jpg','act-2':'web/winter_house.jpg'
+};
+let PHOTOS = {};      // заменённые фото {key: dataURL}
+const PENDING = {};   // ожидают сохранения: {key: dataURL|null}
+
+function gp(o, p){ return p.split('.').reduce((a,k)=>a&&a[k]!==undefined?a[k]:undefined, o); }
+function sp(o, p, v){ const ks=p.split('.'); let c=o; for(let i=0;i<ks.length-1;i++){ if(!c[ks[i]]||typeof c[ks[i]]!=='object') c[ks[i]]={}; c=c[ks[i]]; } c[ks[ks.length-1]]=v; }
+function ph(key, fallback){ return (PHOTOS[key]!==undefined&&PHOTOS[key]!==null) ? PHOTOS[key] : (fallback || PHOTO_KEYS[key] || ''); }
+function mergeDeep(base, src){
+  if(!src || typeof src!=='object') return;
+  Object.keys(src).forEach(k=>{
+    const v = src[k];
+    if(Array.isArray(v)) base[k] = JSON.parse(JSON.stringify(v));
+    else if(v && typeof v==='object'){ if(!base[k]||typeof base[k]!=='object') base[k]={}; mergeDeep(base[k], v); }
+    else base[k] = v;
+  });
+}
+const __gal = {};
+
+/* ---------- рендер ---------- */
+function renderReviews(){
+  const grid = document.getElementById('revGrid');
+  if(!grid) return;
+  const star = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z"/></svg>';
+  const stars = '<div class="rev-stars">'+star+star+star+star+star+'</div>';
+  grid.innerHTML = SITE.reviews.items.map(r=>
+    '<div class="rev-card">'+stars+'<p class="rev-text">'+String(r.text).replace(/</g,'&lt;')+'</p>'
+    +'<div class="rev-who"><b>'+String(r.who).replace(/</g,'&lt;')+'</b><span>'+String(r.when).replace(/</g,'&lt;')+'</span></div></div>'
+  ).join('');
+}
+function applyData(){
+  document.querySelectorAll('[data-k]').forEach(el=>{
+    const v = gp(SITE, el.dataset.k);
+    if(v===undefined||v===null) return;
+    const mk = el.dataset.m || 'text';
+    if(mk==='html') el.innerHTML = v;
+    else if(mk==='href') el.href = v;
+    else if(mk==='src') el.src = v;
+    else if(mk==='placeholder') el.placeholder = v;
+    else if(mk==='ph') el.src = ph(el.dataset.k, v);
+    else if(mk==='bg') el.style.backgroundImage = "url('"+v+"')";
+    else el.textContent = v;
+  });
+  renderFeats('ukkoFeats', SITE.houses.ukko);
+  renderFeats('rauniFeats', SITE.houses.rauni);
+  renderFeats('srubFeats', SITE.houses.srub);
+  if(SITE.houses.yarvi) renderFeats('yarviFeats', SITE.houses.yarvi);
+  renderThumbs('ukkoThumbs','ukkoMain', SITE.houses.ukko.photos,'ukko','h-ukko');
+  renderThumbs('rauniThumbs','rauniMain', SITE.houses.rauni.photos,'rauni','h-rauni');
+  renderThumbs('srubThumbs','srubMain', SITE.houses.srub.photos,'srub','h-srub');
+  renderGallery();
+  renderReviews();
+  if(window.__sightsRender) window.__sightsRender();
+  if(window.__kmapRender) window.__kmapRender();
+  if(window.__tourReload) window.__tourReload();
+}
+function resetSite(){
+  SITE = JSON.parse(JSON.stringify(window.DEFAULT_DATA));
+  PHOTOS = {}; Object.keys(PENDING).forEach(k=>delete PENDING[k]);
+  applyData();
+}
+function loadData(){
+  window.__tfetch('/api/data').then(r=>r.json()).then(j=>{
+    if(j && j.ok && j.data && typeof j.data==='object'){ mergeDeep(SITE, j.data); applyData(); }
+  }).catch(()=>{});
+  const keys = Object.keys(PHOTO_KEYS); let done = 0;
+  const chunks = Math.ceil(keys.length/10);
+  if(!chunks) return;
+  for(let i=0;i<keys.length;i+=10){
+    const part = keys.slice(i, i+10);
+    window.__tfetch('/api/photos?keys='+part.join(',')).then(r=>r.json()).then(j=>{
+      if(j && j.ok && j.photos) Object.keys(j.photos).forEach(k=>{ if(j.photos[k]) PHOTOS[k]=j.photos[k]; });
+    }).catch(()=>{}).then(()=>{ done++; if(done>=chunks) applyData(); });
+  }
+}
+window.SITE = SITE; window.PHOTOS = PHOTOS; window.PENDING = PENDING;
+window.PHOTO_KEYS = PHOTO_KEYS; window.applyData = applyData; window.ph = ph;
+window.DEFAULT_DATA = window.DEFAULT_DATA; window.resetSite = resetSite;
+
+/* ================= RENDER ================= */
+function icon(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">'+d.split('M').map((p,i)=>i===0?'<path d="M'+p:p?'M'+p:'').join('').replace(/<\//g,'')+'</svg>';}
+// простая сборка path: каждый элемент — уже d-строка
+function svgIcon(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="'+d+'"/></svg>';}
+
+function renderFeats(hid, data){
+  const el = document.getElementById(hid);
+  if(!el) return;
+  el.innerHTML = (data.feats||[]).map((f,i)=>{
+    const parts = String(f).split('||');
+    const ic = ((parts[1]||'').trim()) || (DEFAULT_FEAT_ICONS[i]||'');
+    const tx = String(parts[0]).trim();
+    return '<li>'+svgIcon(ic)+'<span>'+tx+'</span></li>';
+  }).join('');
+}
+function renderThumbs(cid, mainId, photos, galId, pkey){
+  const el = document.getElementById(cid);
+  const state = __gal[galId] || (__gal[galId] = { i: 0, bound: false });
+  state.photos = photos; state.mainId = mainId; state.pkey = pkey || '';
+  const frame = document.getElementById('frame'+galId[0].toUpperCase()+galId.slice(1));
+  const countEl = document.getElementById('count'+galId[0].toUpperCase()+galId.slice(1));
+  el.innerHTML = photos.map((p,i)=>'<button data-i="'+i+'" class="'+(i===0?'active':'')+'"><img loading="lazy" src="'+ph(state.pkey+'-'+i, p.src)+'" alt=""></button>').join('');
+  function set(i){
+    const n = photos.length;
+    if(i<0)i=n-1; if(i>=n)i=0;
+    state.i = i;
+    const img = document.getElementById(mainId);
+    img.style.opacity = 0;
+    setTimeout(()=>{img.src = ph(state.pkey+'-'+i, photos[i].src); img.style.opacity = 1;},220);
+    el.querySelectorAll('button').forEach((x,k)=>{
+      x.classList.toggle('active', k===i);
+      if(k===i) x.scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'});
+    });
+    if(countEl) countEl.textContent = (i+1)+' / '+n;
+  }
+  el.querySelectorAll('button').forEach(b=>{
+    b.addEventListener('click',()=>set(+b.dataset.i));
+  });
+  // стрелки и свайп навешиваем один раз
+  if(!state.bound){
+    state.bound = true;
+    document.querySelectorAll('[data-gal="'+galId+'"]').forEach(btn=>{
+      btn.addEventListener('click',()=>set(state.i + (btn.classList.contains('gal-next')?1:-1)));
+    });
+    if(frame){
+      let x0=null;
+      frame.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
+      frame.addEventListener('touchend',e=>{
+        if(x0===null)return;
+        const dx=e.changedTouches[0].clientX-x0;
+        if(Math.abs(dx)>40) set(state.i + (dx<0?1:-1));
+        x0=null;
+      },{passive:true});
+      // свайп мышью на компьютере
+      let mx=null, dragging=false;
+      frame.addEventListener('mousedown',e=>{mx=e.clientX;dragging=true;e.preventDefault();});
+      frame.addEventListener('mousemove',e=>{
+        if(!dragging||mx===null)return;
+        const dx=e.clientX-mx;
+        if(Math.abs(dx)>30){set(state.i + (dx<0?1:-1));mx=e.clientX;}
+      });
+      document.addEventListener('mouseup',()=>{dragging=false;mx=null;},{passive:true});
+      frame.addEventListener('dragstart',e=>e.preventDefault());
+    }
+  }
+  set(0);
+}
+function renderGallery(){
+  const items = SITE.gallery;
+  document.getElementById('galleryGrid').innerHTML = items.map((g,i)=>
+    '<figure><img src="'+ph('gal-'+i, g.src)+'" alt="'+g.cap+'" loading="lazy"><figcaption>'+g.cap+'</figcaption></figure>'
+  ).join('');
+  document.querySelectorAll('#galleryGrid figure').forEach((f,i)=>{
+    f.addEventListener('click',()=>openLightbox(ph('gal-'+i, items[i].src)));
+  });
+}
+/* Инициализация секций: дефолтные данные, затем серверные правки из админки */
+applyData();
+loadData();
+
+/* ================= LIGHTBOX ================= */
+const lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg');
+function openLightbox(src){lbImg.src=src;lb.classList.add('open');}
+document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open');});
+
+/* ====== 3D TOUR (panoramic strip, drag to rotate) ====== */
+const tourSets = {
+  ukko: SITE.houses.ukko.photos,
+  rauni: SITE.houses.rauni.photos,
+  srub: SITE.houses.srub.photos
+};
+let curTourSet = 'ukko';
+const tourImg=document.getElementById('tourImg'), tourCap=document.getElementById('tourCaption'),
+      stage=document.getElementById('tourStage'), dotsBox=document.getElementById('tourDots');
+
+function renderDots(){
+  dotsBox.innerHTML = tourSets[curTourSet].map((_,i)=>'<button class="'+(i===0?'active':'')+'" data-i="'+i+'"></button>').join('');
+}
+renderDots();
+/* drag to rotate — панорамная лента real-фото */
+(function(){
+  const PANOS = {ukko:'web/pano_ukko.jpg', rauni:'web/pano_rauni.jpg', srub:'web/pano_srub.jpg'};
+  let down=false, sx=0, pos=0;
+
+  function applyBg(){
+    stage.style.backgroundImage='url('+PANOS[curTourSet]+')';
+    stage.style.backgroundSize='auto 100%';
+    stage.style.backgroundRepeat='repeat-x';
+    stage.style.backgroundPosition='0 50%';
+    tourImg.style.display='none';
+    updateCaption();
+  }
+  function frameW(){
+    const n = tourSets[curTourSet].length;
+    return stage.offsetWidth/n; // ширина одного кадра в px
+  }
+  function indexFromPos(){
+    const n = tourSets[curTourSet].length;
+    const fw = frameW();
+    if(!fw) return 0;
+    const i = Math.round(-pos/fw);
+    return ((i % n)+n)%n;
+  }
+  function updateCaption(){
+    tourCap.textContent = tourSets[curTourSet][indexFromPos()].cap;
+    renderDotsActive(indexFromPos());
+  }
+  function renderDotsActive(activeIdx){
+    dotsBox.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('active', i===activeIdx));
+  }
+
+  stage.addEventListener('mousedown',e=>{down=true;sx=e.clientX;stage.classList.add('dragging');e.preventDefault();});
+  window.addEventListener('mousemove',e=>{
+    if(!down)return;
+    const dx=e.clientX-sx; sx=e.clientX;
+    pos=(pos+dx)%(stage.offsetWidth||1);
+    stage.style.backgroundPosition=pos+'px 50%';
+    updateCaption();
+  });
+  window.addEventListener('mouseup',()=>{down=false;stage.classList.remove('dragging');});
+  stage.addEventListener('touchstart',e=>{down=true;sx=e.touches[0].clientX;stage.classList.add('dragging');},{passive:true});
+  stage.addEventListener('touchmove',e=>{
+    if(!down)return;
+    const dx=e.touches[0].clientX-sx; sx=e.touches[0].clientX;
+    pos=(pos+dx)%(stage.offsetWidth||1);
+    stage.style.backgroundPosition=pos+'px 50%';
+    updateCaption();
+  },{passive:true});
+  stage.addEventListener('touchend',()=>{down=false;stage.classList.remove('dragging');});
+
+  // стрелки — на один кадр
+  const _next = document.getElementById('tourNext');
+  const _prev = document.getElementById('tourPrev');
+  _next.addEventListener('click',()=>{pos -= frameW();stage.style.backgroundPosition=pos+'px 50%';updateCaption();});
+  _prev.addEventListener('click',()=>{pos += frameW();stage.style.backgroundPosition=pos+'px 50%';updateCaption();});
+
+  // переключатель дома Ukko/Rauni
+  document.querySelectorAll('#tourSwitch button').forEach(b=>{
+    b.addEventListener('click',()=>{
+      document.querySelectorAll('#tourSwitch button').forEach(x=>x.classList.toggle('active', x===b));
+      curTourSet = b.dataset.set;
+      pos = 0;
+      applyBg();
+      renderDots();
+      renderDotsActive(0);
+    });
+  });
+  // кнопки «3D-тур по дому» в карточках домов
+  document.querySelectorAll('[data-tour]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const set = el.dataset.tour;
+      document.querySelectorAll('#tourSwitch button').forEach(x=>x.classList.toggle('active', x.dataset.set===set));
+      curTourSet = set;
+      pos = 0;
+      setTimeout(()=>{ applyBg(); renderDots(); renderDotsActive(0); }, 60);
+    });
+  });
+  // фото-кнопки (точки) — перемотка к кадру
+  dotsBox.addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    pos = -(+b.dataset.i)*frameW();
+    stage.style.backgroundPosition=pos+'px 50%';
+    updateCaption();
+  });
+
+  window.__tourReset = function(){ pos=0; applyBg(); };
+  applyBg();
+  renderDots();
+})();
+
+/* deep-link tour from house buttons: обработчики уже навешаны внутри 3D-тура */
+
+/* ================= HEADER / MENU ================= */
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>40));
+const burger=document.getElementById('burger');
+function toggleMenu(open){
+  burger.classList.toggle('open', open);
+  const nav=document.getElementById('nav');
+  if(open){
+    nav.style.display='flex';
+    nav.style.flexDirection='column';
+    nav.style.position='absolute';
+    nav.style.top='0';nav.style.left='0';nav.style.right='0';
+    nav.style.height='100vh';
+    nav.style.background='rgba(12,15,18,.98)';
+    nav.style.padding='96px 28px 40px';
+    nav.style.gap='22px';
+    nav.style.alignItems='flex-start';
+    nav.style.fontSize='18px';
+    nav.style.zIndex='90';
+    document.body.style.overflow='hidden';
+  }else{
+    nav.style.display='none';
+    document.body.style.overflow='';
+  }
+}
+burger.addEventListener('click',()=>{
+  const nav=document.getElementById('nav');
+  toggleMenu(nav.style.display!=='flex');
+});
+document.querySelectorAll('#nav a').forEach(a=>{
+  a.addEventListener('click',()=>toggleMenu(false));
+});
+
+/* ================= FORM -> TELEGRAM via serverless ================= */
+const toast=document.getElementById('toast');
+function showToast(msg,err){
+  toast.textContent=msg;
+  toast.classList.toggle('err',!!err);
+  toast.classList.add('show');
+  setTimeout(()=>toast.classList.remove('show'),5000);
+}
+document.getElementById('bookForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const hp=document.getElementById('bHp').value;
+  const btn=document.getElementById('bookBtn');
+  const data={
+    house:document.getElementById('bHouse').value,
+    guests:document.getElementById('bGuests').value,
+    checkin:document.getElementById('bIn').value,
+    checkout:document.getElementById('bOut').value,
+    name:document.getElementById('bName').value.trim(),
+    phone:document.getElementById('bPhone').value.trim(),
+    comment:document.getElementById('bComment').value.trim(),
+    hp: hp
+  };
+  if(!data.name||!data.phone||!data.checkin||!data.checkout){showToast('Заполните обязательные поля','err');return;}
+  btn.disabled=true; btn.textContent='Отправляем…';
+  try{
+    const txt='Заявка с сайта: '+data.house+', заезд '+data.checkin+', выезд '+data.checkout+', гостей: '+data.guests+'. '+data.name+', '+data.phone+(data.comment?'. '+data.comment:'');
+    window.open('https://wa.me/79114148321?text='+encodeURIComponent(txt),'_blank');
+    showToast('Открываю WhatsApp — отправьте заявку, и мы подтвердим бронь.');
+    e.target.reset();
+  }catch(err){
+    showToast('Не удалось открыть WhatsApp. Позвоните: +7 911 414-83-21','err');
+  }finally{
+    btn.disabled=false; btn.textContent='Отправить заявку';
+  }
+});
+
+// ===== Достопримечательности (слайдер) =====
+(function(){
+  var SIGHTS = SITE.sights.items;
+  var i=0, timer=null;
+  var img=document.getElementById('sImg'), count=document.getElementById('sCount'),
+      num=document.getElementById('sNum'), nameEl=document.getElementById('sName'),
+      subEl=document.getElementById('sSub'), descEl=document.getElementById('sDesc'),
+      distEl=document.getElementById('sDist'), dots=document.getElementById('sDots');
+  function fadeText(el){
+    el.classList.remove('fade-in'); void el.offsetWidth; el.classList.add('fade-in');
+  }
+  function render(){
+    var s=SIGHTS[i];
+    img.style.opacity=0;
+    setTimeout(function(){ img.src=ph('s-'+i, s.img); img.style.opacity=1; }, 240);
+    count.textContent=(i+1)+' / '+SIGHTS.length;
+    num.textContent=String(i+1).padStart(2,'0');
+    [nameEl,subEl,descEl,distEl].forEach(fadeText);
+    nameEl.textContent=s.name; subEl.textContent=s.sub; descEl.textContent=s.desc; distEl.textContent=s.dist;
+    Array.prototype.forEach.call(dots.children,function(d,k){ d.classList.toggle('active',k===i); });
+  }
+  function go(n){
+    i=(n+SIGHTS.length)%SIGHTS.length; render(); restart();
+  }
+  function restart(){
+    clearInterval(timer);
+    timer=setInterval(function(){ go(i+1); }, 8000);
+  }
+  document.getElementById('sPrev').addEventListener('click',function(){ go(i-1); });
+  document.getElementById('sNext').addEventListener('click',function(){ go(i+1); });
+  dots.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(b) go(+b.dataset.i);
+  });
+  var sx=0;
+  var media=document.getElementById('sMedia');
+  media.addEventListener('touchstart',function(e){ sx=e.touches[0].clientX; },{passive:true});
+  media.addEventListener('touchend',function(e){
+    var dx=e.changedTouches[0].clientX-sx;
+    if(Math.abs(dx)>40) go(dx<0?i+1:i-1);
+  },{passive:true});
+  var sec=document.getElementById('sights');
+  sec.addEventListener('mouseenter',function(){ clearInterval(timer); });
+  sec.addEventListener('mouseleave',restart);
+  for(var k=0;k<SIGHTS.length;k++){
+    var b=document.createElement('button');
+    b.dataset.i=k; if(k===0) b.className='active';
+    dots.appendChild(b);
+  }
+  window.__sightsRender = render;
+  render();
+  restart();
+})();
+
+// ===== Карта Карелии: клики по точкам =====
+(function(){
+  var DATA = SITE.kmap;
+  var img=document.getElementById('kImg'), nameEl=document.getElementById('kName'),
+      descEl=document.getElementById('kDesc'), distEl=document.getElementById('kDist');
+  function show(key){
+    var d=DATA[key]; if(!d)return;
+    document.querySelectorAll('.k-marker').forEach(function(m){ m.classList.toggle('active', m.dataset.key===key); });
+    img.style.opacity=0;
+    setTimeout(function(){ img.src=ph('km-'+key, d.img); img.style.opacity=1; }, 260);
+    [nameEl,descEl,distEl].forEach(function(el){ el.classList.remove('fade-in'); void el.offsetWidth; el.classList.add('fade-in'); });
+    nameEl.textContent=d.name; descEl.textContent=d.desc; distEl.textContent=d.dist;
+  }
+  document.querySelectorAll('.k-marker').forEach(function(m){
+    m.addEventListener('click',function(){ show(m.dataset.key); });
+    m.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){ e.preventDefault(); show(m.dataset.key); }
+    });
+  });
+  window.__kmapRender = function(){ var k=document.querySelector('.k-marker.active'); show(k?k.dataset.key:'home'); };
+})();
+
+// ===== Параллакс сосен =====
+(function(){
+  var pines=document.querySelectorAll('.pines');
+  if(!pines.length)return;
+  var ticking=false;
+  function onScroll(){
+    if(ticking)return;
+    ticking=true;
+    requestAnimationFrame(function(){
+      var y=window.scrollY;
+      if(y<window.innerHeight*1.15){
+        pines[0].style.transform='translateY('+Math.round(y*.13)+'px)';
+        if(pines[1])pines[1].style.transform='translateY('+Math.round(y*.06)+'px)';
+      }
+      ticking=false;
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+
+/* ===== Плавающая панель: Забронировать + Яндекс Карты (всегда на экране) ===== */
+(function(){
+  const fab = document.createElement('div');
+  fab.className = 'fab';
+  fab.innerHTML =
+        '<a class="fab-btn fab-tg" href="https://t.me/+79114148321" target="_blank" rel="noopener" aria-label="Написать в Telegram">' +
+      '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.2-1-.7-1.8-1.6-1.4L2.7 10.1c-1 .4-1 1.9.1 2.2l4.3 1.3 1.6 5.2c.3.9 1.4 1.1 2 .4l2.3-2.4 4.3 3.2c.8.6 2 .2 2.2-.9l2.4-14.5zM8.5 12.9l8.7-5.4c.4-.2.8.3.4.6l-7.1 6.5c-.2.2-.4.5-.4.8l-.2 2.1c0 .3-.5.4-.6 0l-1.1-3.6c-.1-.4 0-.8.3-1z"/></svg>' +
+    '</a>' +
+'<a class="fab-btn fab-wa" href="https://wa.me/79114148321" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">' +
+'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>' +
+'<span class="fab-label">WhatsApp</span></a>' +
+'<a class="fab-btn fab-map" href="https://yandex.ru/maps/org/lakhta_yarvi/202224905359" target="_blank" rel="noopener" aria-label="Мы на Яндекс Картах">' +
+      '<svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-6.5-5.4-6.5-10A6.5 6.5 0 0 1 12 4.5 6.5 6.5 0 0 1 18.5 11c0 4.6-6.5 10-6.5 10z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="11" r="2.4" fill="#e2231a"/><circle cx="12" cy="11" r="1.05" fill="#fff"/></svg>' +
+      '<span class="fab-label">Яндекс Карты</span></a>' +
+    '<a class="fab-btn fab-book" href="#booking" aria-label="Забронировать дом">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>' +
+      '<span class="fab-label">Забронировать</span></a>';
+  document.body.appendChild(fab);
+})();
+
+/* ===== Клик по имени дома в hero: плавный скролл + подсветка карточки ===== */
+(function(){
+  document.querySelectorAll('.hm-houses a[data-jump]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      const el = document.getElementById('house-' + a.dataset.jump);
+      if(!el) return;
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      setTimeout(function(){
+        el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+        setTimeout(function(){ el.classList.remove('flash'); }, 2600);
+      }, 650);
+    });
+  });
+})();
+</script>
+<script src="web/admin.js"></script>
+<script>
+(function(){
+  var TOKEN='91KcJZAztf';
+  var boxes=[].slice.call(document.querySelectorAll('.avail-box[data-apt]'));
+  if(!boxes.length)return;
+  function fmt(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+  function addM(d,n){return new Date(d.getFullYear(),d.getMonth()+n,1);}
+  var now=new Date();now.setHours(0,0,0,0);
+  var start=new Date(now.getFullYear(),now.getMonth(),1);
+  var MONTHS=['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'];
+  function load(apt){var ctl=(typeof AbortController!=='undefined')?new AbortController():null;var to=setTimeout(function(){if(ctl)ctl.abort()},6000);return fetch('https://realtycalendar.ru/v2/widget/'+TOKEN+'/calendar',{method:'POST',headers:{'Content-Type':'application/json'},signal:ctl?ctl.signal:undefined,body:JSON.stringify({begin_date:fmt(start),end_date:fmt(new Date(start.getFullYear(),start.getMonth()+2,0)),guests:{adults:2,children:[]},apartment_id:+apt})}).then(function(r){clearTimeout(to);return r.json()}).catch(function(e){clearTimeout(to);throw e}).then(function(j){var m={};(j.calendar||[]).forEach(function(d){m[d.date]=d.available;});return m;});}
+  function render(box,avail){
+    var wrap=box.querySelector('.avail-months');wrap.innerHTML='';
+    for(var mi=0;mi<2;mi++){
+      var first=addM(start,mi);
+      var html='<div class="avail-m"><b>'+MONTHS[first.getMonth()]+' '+first.getFullYear()+'</b><div class="avail-grid">';
+      ['пн','вт','ср','чт','пт','сб','вс'].forEach(function(w){html+='<span class="wd">'+w+'</span>';});
+      var lead=(first.getDay()+6)%7;
+      for(var e=0;e<lead;e++)html+='<span></span>';
+      var dim=new Date(first.getFullYear(),first.getMonth()+1,0).getDate();
+      for(var day=1;day<=dim;day++){
+        var dt=new Date(first.getFullYear(),first.getMonth(),day);
+        if(dt<now){html+='<span class="avail-past">'+day+'</span>';continue;}
+        var key=fmt(dt);
+        html+='<span class="avail-d'+(avail[key]===true?'':' busy')+'">'+day+'</span>';
+      }
+      wrap.innerHTML+=html+'</div></div>';
+    }
+    box.querySelector('.avail-live').textContent='· обновлено сегодня';
+  }
+  function run(){
+    boxes.forEach(function(box){
+      load(box.dataset.apt).then(function(a){render(box,a);}).catch(function(){
+        box.querySelector('.avail-months').innerHTML='<p class="avail-soon">Не удалось загрузить календарь. Позвоните: +7 911 414 83 21</p>';
+      });
+    });
+  }
+  run();
+  setInterval(run,3600000);
+})();
+</script>
+<script>
+(function(){
+  function apply(light){
+    document.body.classList.toggle('light',light);
+    try{localStorage.setItem('karelia-theme',light?'light':'dark');}catch(e){}
+  }
+  try{if(document.documentElement.classList.contains('light-pending')){document.documentElement.classList.remove('light-pending');document.body.classList.add('light');}}catch(e){}
+  var btn=document.getElementById('themeToggle');
+  if(btn)btn.addEventListener('click',function(){apply(!document.body.classList.contains('light'));});
+})();
+</script>
+
+<!-- === FAIL-SAFE: the page must become visible no matter what === -->
+<script>
+(function(){
+  function forceShow(){
+    try{
+      var d=document.documentElement,b=document.body;
+      if(d)d.classList.remove('light-pending');
+      if(b){ b.style.setProperty('opacity','1','important');
+             b.style.setProperty('visibility','visible','important');
+             b.style.setProperty('display','block','important'); }
+    }catch(e){}
+  }
+  try{ forceShow(); }catch(e){}
+  setTimeout(forceShow, 1500);
+  setTimeout(forceShow, 4000);
+  window.addEventListener('load', forceShow);
+  window.addEventListener('pageshow', forceShow);
+  document.addEventListener('DOMContentLoaded', forceShow);
+  window.addEventListener('error', forceShow, true);
+  window.addEventListener('unhandledrejection', forceShow, true);
+})();
+</script>
+</body>
+</html>
